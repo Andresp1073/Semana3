@@ -1,0 +1,48 @@
+.list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.desktop {
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.mobile {
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.4rem;
+}
+
+.link {
+  display: block;
+  border-radius: var(--radius-sm);
+  color: var(--color-neutral-700);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.desktop .link {
+  padding: 0.5rem 0.62rem;
+  font-size: 0.84rem;
+}
+
+.mobile .link {
+  padding: 0.8rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.link:hover {
+  background: var(--color-primary-50);
+  color: var(--color-primary-800);
+}
+
+.active {
+  background: var(--color-primary-100);
+  color: var(--color-primary-900);
+}
