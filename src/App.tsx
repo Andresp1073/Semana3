@@ -1,8 +1,13 @@
 import { Footer } from "./components/layout/Footer";
 import { Header } from "./components/layout/Header";
-import { protocolSections } from "./data/sections";
+import { AiSection } from "./sections/ai/AiSection";
+import { CollaborationSection } from "./sections/collaboration/CollaborationSection";
+import { CommunitySection } from "./sections/community/CommunitySection";
+import { EvaluationSection } from "./sections/evaluation/EvaluationSection";
+import { GoalsSection } from "./sections/goals/GoalsSection";
 import { Hero } from "./sections/hero/Hero";
-import { PlaceholderSection } from "./sections/PlaceholderSection";
+import { TimeSection } from "./sections/time/TimeSection";
+import { ToolsSection } from "./sections/tools/ToolsSection";
 
 function App() {
   return (
@@ -13,9 +18,13 @@ function App() {
       <Header />
       <main id="contenido" tabIndex={-1}>
         <Hero />
-        {protocolSections.map((section) => (
-          <PlaceholderSection key={section.id} section={section} />
-        ))}
+        <TimeSection />
+        <GoalsSection />
+        <CollaborationSection />
+        <CommunitySection />
+        <ToolsSection />
+        <AiSection />
+        <EvaluationSection />
       </main>
       <Footer />
     </>

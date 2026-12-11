@@ -1,0 +1,153 @@
+.questionList {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: question;
+}
+
+.questionList li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+
+.questionNumber {
+  display: inline-grid;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid var(--color-primary-200);
+  border-radius: 50%;
+  background: var(--color-primary-50);
+  color: var(--color-primary-700);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.questionList h4 {
+  margin-bottom: 0.15rem;
+  font-size: 0.89rem;
+  line-height: 1.45;
+}
+
+.questionList p {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.cycleWrap {
+  margin-top: 1rem;
+}
+
+.tableBlock {
+  min-width: 0;
+  padding: clamp(1.1rem, 2.2vw, 1.5rem);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+}
+
+.sectionHeading {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.guideHeading {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.linkGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.linkCard {
+  padding: 1rem;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+}
+
+.linkCard svg {
+  margin-bottom: 0.45rem;
+  color: var(--color-success-600);
+}
+
+.linkCard h4 {
+  margin-bottom: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.linkCard p {
+  color: var(--color-text-secondary);
+  font-size: 0.81rem;
+  line-height: 1.58;
+}
+
+.closingCard {
+  border-color: var(--color-primary-200);
+  background:
+    linear-gradient(135deg, rgba(232, 240, 250, 0.78), rgba(255, 255, 255, 0.94)),
+    var(--color-white);
+}
+
+.closingIcon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--color-primary-900);
+  color: var(--color-white);
+}
+
+.closingLead {
+  max-width: 76ch;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.closingList {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.closingList li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--color-primary-800);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.closingList li::before {
+  position: absolute;
+  top: 0.55rem;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-primary-500);
+  content: "";
+}
+
+@media (max-width: 760px) {
+  .linkGrid {
+    grid-template-columns: 1fr;
+  }
+}

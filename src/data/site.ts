@@ -17,21 +17,21 @@ export const heroContent: HeroContent = {
   purpose:
     "Fortalecer el aprendizaje autónomo mediante una mejor organización del tiempo, la definición de metas alcanzables y el uso responsable de herramientas digitales, aplicado a la formación universitaria y al desarrollo del proyecto integrador.",
   primaryAction: "Explorar las secciones",
-  secondaryAction: "Ver seguimiento de metas",
+  secondaryAction: "Ver meta SMART",
 };
 
 export const heroHighlights: Highlight[] = [
   {
     title: "7 secciones",
-    detail: "Un recorrido guiado por el protocolo",
+    detail: "Un recorrido completo por el protocolo",
   },
   {
     title: "Meta a dos semanas",
-    detail: "Seguimiento de actividades y avances",
+    detail: "Criterios SMART y evidencias observables",
   },
   {
-    title: "Persistencia local",
-    detail: "Tus registros quedarán en tu dispositivo",
+    title: "Revisión crítica",
+    detail: "Herramientas, IA y mejora continua",
   },
 ];
 

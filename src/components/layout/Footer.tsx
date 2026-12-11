@@ -40,7 +40,7 @@ export function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <p>Estructura base · Fase 2</p>
+          <p>Contenido académico · Fase 3</p>
           <p>{siteIdentity.university}</p>
           <a href="#inicio" className={styles.backToTop}>
             Volver al inicio

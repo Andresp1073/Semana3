@@ -1,0 +1,134 @@
+.summaryCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.summaryValue {
+  color: var(--color-primary-900);
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.summaryValue span {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.summaryFacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.2rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--color-primary-200);
+}
+
+.summaryFacts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--color-primary-700);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.pomodoroCard {
+  height: 100%;
+}
+
+.pomodoroList {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pomodoroList li {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  color: var(--color-text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.pomodoroList strong {
+  color: var(--color-primary-900);
+}
+
+.stepNumber {
+  display: inline-grid;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--color-primary-100);
+  color: var(--color-primary-700);
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+
+.cycleNote {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-start;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-neutral-150);
+  color: var(--color-text-secondary);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.cycleNote svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--color-primary-500);
+}
+
+.principleList {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.principleList li {
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--color-primary-200);
+}
+
+.principleList h4 {
+  margin-bottom: 0.2rem;
+  color: var(--color-primary-900);
+  font-size: 0.9rem;
+}
+
+.principleList p {
+  color: var(--color-text-secondary);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.planBlock {
+  min-width: 0;
+  padding: clamp(1.1rem, 2.2vw, 1.5rem);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+}
+
+.planHeading {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
