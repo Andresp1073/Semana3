@@ -2,6 +2,7 @@ import type { HeroContent, Highlight, SiteIdentity } from "../types/content";
 import type { NavItem } from "../types/navigation";
 
 export const siteIdentity: SiteIdentity = {
+  author: "Andres Mauricio Peña Guasca",
   course: "FISH I – Técnicas de Aprendizaje Autónomo",
   shortCourse: "FISH I",
   program: "Ingeniería en Inteligencia Artificial y Ciencia de Datos",

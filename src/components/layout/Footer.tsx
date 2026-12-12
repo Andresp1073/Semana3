@@ -1,4 +1,5 @@
 import { ArrowUp, GraduationCap, UserRound } from "lucide-react";
+import { TrackingReset } from "../tracking/TrackingReset";
 import { siteIdentity } from "../../data/site";
 import styles from "./Footer.module.css";
 
@@ -39,9 +40,13 @@ export function Footer() {
           </div>
         </div>
 
+        <TrackingReset />
+
         <div className={styles.bottom}>
-          <p>Contenido académico · Fase 3</p>
-          <p>{siteIdentity.university}</p>
+          <p>Contenido académico · Fase 4</p>
+          <p>
+            {siteIdentity.author} · {siteIdentity.university}
+          </p>
           <a href="#inicio" className={styles.backToTop}>
             Volver al inicio
             <ArrowUp size={15} aria-hidden="true" />

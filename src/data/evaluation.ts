@@ -7,39 +7,39 @@ import type {
 
 export const selfAssessmentQuestions: AssessmentQuestion[] = [
   {
-    id: "cumplimiento",
+    id: "actividades",
     number: "01",
-    question: "¿Cumplí las cinco sesiones y la meta SMART tal como las definí?",
+    question: "¿Qué actividades completé?",
     purpose:
-      "Contrastar lo planificado con lo realizado, sin ajustar la meta para que parezca cumplida.",
+      "Reconocer lo realizado y contrastarlo con las actividades que había programado.",
   },
   {
-    id: "evidencia",
+    id: "dificultades",
     number: "02",
-    question: "¿Qué evidencia concreta demuestra el avance?",
+    question: "¿Qué dificultades encontré?",
     purpose:
-      "Distinguir una intención de un resultado observable: archivos, notas, ejercicios, borradores o commits.",
+      "Nombrar los obstáculos concretos antes de proponer una solución.",
   },
   {
-    id: "dificultad",
+    id: "avance",
     number: "03",
-    question: "¿Qué dificultad apareció y qué causa identifiqué?",
+    question: "¿Cómo resolví o avancé?",
     purpose:
-      "Describir el obstáculo y su causa probable antes de proponer una solución.",
+      "Describir las acciones que permitieron superar el obstáculo o mantener el progreso.",
   },
   {
-    id: "estrategia",
+    id: "aprendizaje",
     number: "04",
-    question: "¿Qué estrategia funcionó y cuál debo cambiar?",
+    question: "¿Qué aprendizaje obtuve?",
     purpose:
-      "Conservar lo útil y modificar lo que no favorece el aprendizaje o el cumplimiento.",
+      "Identificar el conocimiento o la estrategia que conviene conservar.",
   },
   {
     id: "ajuste",
     number: "05",
-    question: "¿Qué ajuste concreto aplicaré en la siguiente semana?",
+    question: "¿Qué debo ajustar la próxima semana?",
     purpose:
-      "Cerrar la evaluación con una acción verificable, no con una intención general.",
+      "Cerrar la evaluación con una acción verificable para el siguiente ciclo.",
   },
 ];
 

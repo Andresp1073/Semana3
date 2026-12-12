@@ -1,0 +1,126 @@
+.reset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: clamp(2rem, 5vw, 3rem);
+  padding: 1.1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.text {
+  max-width: 680px;
+}
+
+.title {
+  color: var(--color-primary-200);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.text p {
+  margin-top: 0.4rem;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.feedback {
+  color: #a9e0bf !important;
+}
+
+.trigger {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.58rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.trigger:hover {
+  border-color: rgba(255, 255, 255, 0.38);
+  background: rgba(255, 255, 255, 0.11);
+  color: var(--color-white);
+}
+
+.confirm {
+  display: grid;
+  gap: 0.55rem;
+  flex-shrink: 0;
+  max-width: 360px;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.14);
+}
+
+.confirm p {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-start;
+  color: #ffd7d2;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.confirm p svg {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.confirmButton,
+.cancel {
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.73rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.confirmButton {
+  border: 1px solid #d9a29c;
+  background: #b33a2c;
+  color: var(--color-white);
+}
+
+.confirmButton:hover {
+  background: #982f24;
+}
+
+.cancel {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cancel:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-white);
+}
+
+@media (max-width: 560px) {
+  .reset {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -6,6 +6,7 @@ import {
   ListChecks,
   Timer,
 } from "lucide-react";
+import { WeeklyPlanner } from "../../components/tracking/WeeklyPlanner";
 import { Badge } from "../../components/ui/Badge";
 import { Callout } from "../../components/ui/Callout";
 import { Card } from "../../components/ui/Card";
@@ -160,6 +161,8 @@ export function TimeSection() {
             revisión semanal.
           </p>
         </div>
+
+        <WeeklyPlanner />
 
         <div className={shared.twoCols}>
           <Card>

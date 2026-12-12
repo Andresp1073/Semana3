@@ -1,0 +1,176 @@
+.planner {
+  min-width: 0;
+}
+
+.heading {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+
+.iconWrap {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--color-primary-100);
+  color: var(--color-primary-700);
+}
+
+.title {
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.text {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.progressBlock {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 1.15rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-primary-200);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-50);
+}
+
+.progressBlock > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.weekLabel {
+  flex-shrink: 0;
+  color: var(--color-primary-700);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.list {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--color-neutral-150);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+}
+
+.itemBody {
+  min-width: 0;
+}
+
+.dayLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.6rem;
+  align-items: baseline;
+}
+
+.day {
+  color: var(--color-primary-900);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.duration {
+  color: var(--color-text-secondary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.activity {
+  margin-top: 0.16rem;
+  color: var(--color-text-secondary);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.toggle {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--color-primary-200);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-primary-700);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.toggle:hover {
+  border-color: var(--color-primary-300);
+  background: var(--color-primary-50);
+}
+
+.completed {
+  border-color: #b9dfc9;
+  background: var(--color-success-100);
+  color: var(--color-success-700);
+}
+
+.completed:hover {
+  border-color: #9ed2b4;
+  background: #d9eee3;
+}
+
+.note {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-start;
+  margin-top: 0.9rem;
+  color: var(--color-text-secondary);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.note svg {
+  flex-shrink: 0;
+  margin-top: 0.14rem;
+  color: var(--color-primary-500);
+}
+
+@media (max-width: 640px) {
+  .progressBlock {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .toggle {
+    align-self: flex-start;
+  }
+}

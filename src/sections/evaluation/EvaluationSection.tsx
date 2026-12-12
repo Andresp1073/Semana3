@@ -1,11 +1,12 @@
 import {
   BookOpen,
   CheckCircle2,
-  HelpCircle,
   RefreshCcw,
   Scale,
   Sparkles,
 } from "lucide-react";
+import { DifficultyLog } from "../../components/tracking/DifficultyLog";
+import { SelfAssessment } from "../../components/tracking/SelfAssessment";
 import { Badge } from "../../components/ui/Badge";
 import { Callout } from "../../components/ui/Callout";
 import { Card } from "../../components/ui/Card";
@@ -17,7 +18,6 @@ import {
   coEvaluationCriteria,
   improvementCycle,
   previousGuideLinks,
-  selfAssessmentQuestions,
 } from "../../data/evaluation";
 import { protocolSections } from "../../data/sections";
 import type { EvaluationCriterion } from "../../types/content";
@@ -43,61 +43,38 @@ export function EvaluationSection() {
       <div className={shared.stack}>
         <Callout title="Evaluar para decidir el siguiente paso" tone="info">
           <p>
-            Estas preguntas no generan una calificación ni guardan respuestas.
-            Su función es orientar una pausa de reflexión al finalizar la semana
-            y convertirla en un ajuste concreto.
+            Estas preguntas no generan una calificación. Tus respuestas se
+            guardan únicamente en este navegador para orientar una pausa de
+            reflexión al finalizar la semana y convertirla en un ajuste concreto.
           </p>
         </Callout>
 
-        <div className={shared.twoCols}>
-          <Card>
-            <div className={shared.cardHead}>
-              <span className={shared.iconWrap} aria-hidden="true">
-                <HelpCircle size={22} strokeWidth={1.8} />
-              </span>
-              <div>
-                <Badge tone="primary">Autoevaluación</Badge>
-                <h3 className={shared.cardTitle}>Cinco preguntas de cierre</h3>
-              </div>
-            </div>
-            <ol className={styles.questionList}>
-              {selfAssessmentQuestions.map((item) => (
-                <li key={item.id}>
-                  <span className={styles.questionNumber} aria-hidden="true">
-                    {item.number}
-                  </span>
-                  <div>
-                    <h4>{item.question}</h4>
-                    <p>{item.purpose}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </Card>
+        <SelfAssessment />
 
-          <Card tone="muted">
-            <div className={shared.cardHead}>
-              <span className={shared.iconWrap} aria-hidden="true">
-                <RefreshCcw size={22} strokeWidth={1.8} />
-              </span>
-              <div>
-                <Badge tone="success">Mejora continua</Badge>
-                <h3 className={shared.cardTitle}>El ciclo vuelve a empezar</h3>
-              </div>
+        <DifficultyLog />
+
+        <Card tone="muted">
+          <div className={shared.cardHead}>
+            <span className={shared.iconWrap} aria-hidden="true">
+              <RefreshCcw size={22} strokeWidth={1.8} />
+            </span>
+            <div>
+              <Badge tone="success">Mejora continua</Badge>
+              <h3 className={shared.cardTitle}>El ciclo vuelve a empezar</h3>
             </div>
-            <p className={shared.cardText}>
-              La evaluación no es el final del proceso. La información obtenida
-              alimenta una nueva planificación, con prioridades y estrategias
-              ajustadas a lo que realmente ocurrió.
-            </p>
-            <div className={styles.cycleWrap}>
-              <Cycle
-                steps={improvementCycle}
-                loopLabel="Cada mejora se convierte en el punto de partida del siguiente ciclo."
-              />
-            </div>
-          </Card>
-        </div>
+          </div>
+          <p className={shared.cardText}>
+            La evaluación no es el final del proceso. La información obtenida
+            alimenta una nueva planificación, con prioridades y estrategias
+            ajustadas a lo que realmente ocurrió.
+          </p>
+          <div className={styles.cycleWrap}>
+            <Cycle
+              steps={improvementCycle}
+              loopLabel="Cada mejora se convierte en el punto de partida del siguiente ciclo."
+            />
+          </div>
+        </Card>
 
         <div className={styles.tableBlock}>
           <div className={styles.sectionHeading}>

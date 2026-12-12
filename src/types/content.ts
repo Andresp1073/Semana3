@@ -1,6 +1,7 @@
 import type { SectionId } from "./navigation";
 
 export interface SiteIdentity {
+  author: string;
   course: string;
   shortCourse: string;
   program: string;

@@ -3,12 +3,13 @@
   border: 1px solid var(--color-primary-200);
   border-radius: var(--radius-lg);
   background: var(--color-primary-50);
+  container-type: inline-size;
 }
 
 .cycle {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -49,6 +50,7 @@
 }
 
 .arrow {
+  display: none;
   position: absolute;
   top: 1.55rem;
   right: -1.45rem;
@@ -69,19 +71,19 @@
   font-weight: 600;
 }
 
-@media (max-width: 900px) {
+@container (min-width: 400px) {
   .cycle {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.9rem;
-  }
-
-  .arrow {
-    display: none;
   }
 }
 
-@media (max-width: 520px) {
+@container (min-width: 840px) {
   .cycle {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+
+  .arrow {
+    display: block;
   }
 }

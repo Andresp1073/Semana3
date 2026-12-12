@@ -7,6 +7,7 @@ import {
   Target,
   Wrench,
 } from "lucide-react";
+import { StudySessions } from "../../components/tracking/StudySessions";
 import { Badge } from "../../components/ui/Badge";
 import { Callout } from "../../components/ui/Callout";
 import { Card } from "../../components/ui/Card";
@@ -118,11 +119,13 @@ export function GoalsSection() {
           <Callout tone="info" title="Sobre las evidencias">
             <p>
               Los ejemplos de evidencia indican qué se conservará durante el
-              seguimiento. En esta sección no se declaran avances logrados ni se
-              muestran resultados precargados.
+              seguimiento. En el registro interactivo solo aparecen las sesiones
+              que tú agregues; no se declaran avances precargados.
             </p>
           </Callout>
         </div>
+
+        <StudySessions />
 
         <div className={shared.twoCols}>
           <Card>

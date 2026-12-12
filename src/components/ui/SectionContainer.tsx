@@ -32,11 +32,12 @@ export function SectionContainer({
           <p className={styles.eyebrow}>
             Sección {String(number).padStart(2, "0")}
           </p>
-          <h2 id={headingId} className={styles.title}>
+          <h1 id={headingId} className={styles.title}>
             {title}
-          </h2>
+          </h1>
           <p className={styles.description}>{description}</p>
         </header>
+        <h2 className="visuallyHidden">Contenido de la sección</h2>
         {children}
       </div>
     </section>

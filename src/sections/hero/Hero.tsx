@@ -85,6 +85,10 @@ export function Hero() {
                 <dd>{siteIdentity.program}</dd>
               </div>
               <div>
+                <dt>Autor</dt>
+                <dd>{siteIdentity.author}</dd>
+              </div>
+              <div>
                 <dt>Universidad</dt>
                 <dd>{siteIdentity.university}</dd>
               </div>
