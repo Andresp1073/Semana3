@@ -116,7 +116,8 @@
 }
 
 .field input:focus-visible,
-.field textarea:focus-visible {
+.field textarea:focus-visible,
+.field input[type="date"]:focus-within {
   border-color: var(--color-primary-400);
   outline: 3px solid var(--color-primary-200);
   outline-offset: 1px;
