@@ -1,7 +1,7 @@
 import { createContext, useContext } from "react";
 import type {
   DifficultyInput,
-  ProtocolStateV1,
+  ProtocolStateV2,
   StudySessionInput,
   TrackingDayId,
 } from "../types/tracking";
@@ -13,7 +13,7 @@ export interface StorageNotice {
 }
 
 export interface ProtocolContextValue {
-  state: ProtocolStateV1;
+  state: ProtocolStateV2;
   storageNotice: StorageNotice | null;
   resetToken: number;
   dismissStorageNotice: () => void;

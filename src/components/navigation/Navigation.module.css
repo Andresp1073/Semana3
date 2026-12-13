@@ -28,6 +28,9 @@
 }
 
 .desktop .link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
   padding: 0.5rem 0.62rem;
   font-size: 0.84rem;
 }

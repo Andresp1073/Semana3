@@ -1,3 +1,4 @@
+import { useId } from "react";
 import { classNames } from "../../utils/classNames";
 import styles from "./ProgressIndicator.module.css";
 
@@ -14,6 +15,7 @@ export function ProgressIndicator({
   label,
   hint,
 }: ProgressIndicatorProps) {
+  const hintId = useId();
   const safeMax = max > 0 ? max : 1;
   const clampedValue = Math.min(Math.max(value, 0), safeMax);
   const percentage = Math.round((clampedValue / safeMax) * 100);
@@ -33,13 +35,18 @@ export function ProgressIndicator({
         aria-valuemax={safeMax}
         aria-valuenow={clampedValue}
         aria-valuetext={`${percentage}% completado`}
+        aria-describedby={hint ? hintId : undefined}
       >
         <span
           className={classNames(styles.fill, isComplete && styles.complete)}
           style={{ width: `${percentage}%` }}
         />
       </div>
-      {hint ? <p className={styles.hint}>{hint}</p> : null}
+      {hint ? (
+        <p id={hintId} className={styles.hint} aria-live="polite">
+          {hint}
+        </p>
+      ) : null}
     </div>
   );
 }

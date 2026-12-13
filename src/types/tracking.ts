@@ -38,14 +38,31 @@ export interface AssessmentAnswer {
   updatedAt: string | null;
 }
 
-export interface PlannerState {
+export interface PlannerWeek {
   completedDays: TrackingDayId[];
+  updatedAt: string | null;
+}
+
+export interface PlannerState {
+  weeks: Record<string, PlannerWeek>;
+  updatedAt: string | null;
+}
+
+export interface ProtocolStateV2 {
+  schemaVersion: 2;
+  planner: PlannerState;
+  sessions: StudySession[];
+  difficulties: DifficultyEntry[];
+  selfAssessment: Record<string, AssessmentAnswer>;
   updatedAt: string | null;
 }
 
 export interface ProtocolStateV1 {
   schemaVersion: 1;
-  planner: PlannerState;
+  planner: {
+    completedDays: TrackingDayId[];
+    updatedAt: string | null;
+  };
   sessions: StudySession[];
   difficulties: DifficultyEntry[];
   selfAssessment: Record<string, AssessmentAnswer>;

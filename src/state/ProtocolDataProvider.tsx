@@ -3,11 +3,12 @@ import { selfAssessmentQuestions } from "../data/evaluation";
 import type {
   DifficultyEntry,
   DifficultyInput,
-  ProtocolStateV1,
+  ProtocolStateV2,
   StudySession,
   StudySessionInput,
   TrackingDayId,
 } from "../types/tracking";
+import { getWeekKey } from "../utils/date";
 import {
   ProtocolDataContext,
   type StorageNotice,
@@ -33,7 +34,7 @@ function createId(prefix: string): string {
 
 export function ProtocolDataProvider({ children }: ProtocolDataProviderProps) {
   const [initialLoad] = useState(loadProtocolState);
-  const [state, setState] = useState<ProtocolStateV1>(initialLoad.state);
+  const [state, setState] = useState<ProtocolStateV2>(initialLoad.state);
   const [storageNotice, setStorageNotice] = useState<StorageNotice | null>(
     initialLoad.notice && initialLoad.level
       ? { level: initialLoad.level, message: initialLoad.notice }
@@ -62,16 +63,29 @@ export function ProtocolDataProvider({ children }: ProtocolDataProviderProps) {
 
   const togglePlannerDay = useCallback((day: TrackingDayId) => {
     setState((current) => {
-      const isCompleted = current.planner.completedDays.includes(day);
-      const completedDays = isCompleted
-        ? current.planner.completedDays.filter((item) => item !== day)
-        : [...current.planner.completedDays, day];
       const now = new Date().toISOString();
+      const weekKey = getWeekKey();
+      const currentWeek = current.planner.weeks[weekKey];
+      const currentDays = currentWeek?.completedDays ?? [];
+      const isCompleted = currentDays.includes(day);
+      const completedDays = isCompleted
+        ? currentDays.filter((item) => item !== day)
+        : [...currentDays, day];
+      const weeks = { ...current.planner.weeks };
+
+      if (completedDays.length > 0) {
+        weeks[weekKey] = {
+          completedDays,
+          updatedAt: now,
+        };
+      } else {
+        delete weeks[weekKey];
+      }
 
       return {
         ...current,
         planner: {
-          completedDays,
+          weeks,
           updatedAt: now,
         },
         updatedAt: now,

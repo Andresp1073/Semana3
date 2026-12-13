@@ -2,6 +2,7 @@
   display: inline-flex;
   gap: 0.35rem;
   align-items: center;
+  min-height: 38px;
   padding: 0.4rem 0.55rem;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
@@ -37,6 +38,7 @@
 
 .danger,
 .cancel {
+  min-height: 38px;
   padding: 0.38rem 0.55rem;
   border-radius: var(--radius-sm);
   font-size: 0.72rem;

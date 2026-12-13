@@ -61,6 +61,7 @@
   align-items: center;
   gap: 0.35rem;
   width: fit-content;
+  min-height: 42px;
   margin-top: auto;
   padding-top: 1rem;
   color: var(--color-primary-700);

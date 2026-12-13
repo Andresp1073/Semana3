@@ -43,7 +43,7 @@ export function Footer() {
         <TrackingReset />
 
         <div className={styles.bottom}>
-          <p>Contenido académico · Fase 4</p>
+          <p>Contenido académico · Fase 5</p>
           <p>
             {siteIdentity.author} · {siteIdentity.university}
           </p>

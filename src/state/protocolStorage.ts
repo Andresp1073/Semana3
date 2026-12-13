@@ -5,18 +5,23 @@ import {
   type AssessmentAnswer,
   type DifficultyEntry,
   type DifficultyStatus,
-  type ProtocolStateV1,
+  type PlannerWeek,
+  type ProtocolStateV2,
   type StudySession,
   type TrackingDayId,
 } from "../types/tracking";
 import {
+  getWeekKey,
   isFutureDate,
   isValidDateInput,
   isValidDateTime,
+  isValidWeekKey,
 } from "../utils/date";
 
-export const STORAGE_KEY = "protocolo.gestion.v1";
-export const CORRUPT_STORAGE_KEY = "protocolo.gestion.v1.corrupt";
+export const STORAGE_KEY = "protocolo.gestion.v2";
+export const LEGACY_STORAGE_KEY = "protocolo.gestion.v1";
+export const CORRUPT_STORAGE_KEY = "protocolo.gestion.v2.corrupt";
+export const LEGACY_CORRUPT_STORAGE_KEY = "protocolo.gestion.v1.corrupt";
 
 const LIMITS = {
   answer: 4000,
@@ -35,21 +40,21 @@ export interface StorageOperationResult {
 }
 
 export interface LoadProtocolResult {
-  state: ProtocolStateV1;
+  state: ProtocolStateV2;
   notice: string | null;
   level: StorageNoticeLevel | null;
 }
 
 interface NormalizedState {
-  state: ProtocolStateV1;
+  state: ProtocolStateV2;
   repaired: boolean;
 }
 
-function createInitialState(): ProtocolStateV1 {
+function createInitialState(): ProtocolStateV2 {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     planner: {
-      completedDays: [],
+      weeks: {},
       updatedAt: null,
     },
     sessions: [],
@@ -98,6 +103,81 @@ function readDateTime(value: unknown): string | null {
   }
 
   return null;
+}
+
+function readCompletedDays(value: unknown): {
+  completedDays: TrackingDayId[];
+  repaired: boolean;
+} {
+  if (!Array.isArray(value)) {
+    return { completedDays: [], repaired: true };
+  }
+
+  const completedDays = TRACKING_DAY_IDS.filter((day) =>
+    value.some((candidate) => candidate === day),
+  );
+  const repaired =
+    value.some((candidate) => !isTrackingDay(candidate)) ||
+    completedDays.length !== new Set(value).size;
+
+  return { completedDays, repaired };
+}
+
+function normalizePlannerWeek(value: unknown): {
+  week: PlannerWeek | null;
+  repaired: boolean;
+} {
+  if (!isRecord(value)) {
+    return { week: null, repaired: true };
+  }
+
+  const completed = readCompletedDays(value.completedDays);
+  const updatedAt = readDateTime(value.updatedAt);
+  const repaired =
+    completed.repaired || (value.updatedAt !== null && !updatedAt);
+
+  return {
+    week: {
+      completedDays: completed.completedDays,
+      updatedAt,
+    },
+    repaired,
+  };
+}
+
+function normalizePlanner(value: unknown): {
+  weeks: Record<string, PlannerWeek>;
+  updatedAt: string | null;
+  repaired: boolean;
+} {
+  if (!isRecord(value)) {
+    return { weeks: {}, updatedAt: null, repaired: true };
+  }
+
+  const updatedAt = readDateTime(value.updatedAt);
+  let repaired = value.updatedAt !== null && !updatedAt;
+
+  if (!isRecord(value.weeks)) {
+    return { weeks: {}, updatedAt, repaired: true };
+  }
+
+  const weeks: Record<string, PlannerWeek> = {};
+
+  for (const [weekKey, weekValue] of Object.entries(value.weeks)) {
+    if (!isValidWeekKey(weekKey)) {
+      repaired = true;
+      continue;
+    }
+
+    const normalized = normalizePlannerWeek(weekValue);
+    repaired = repaired || normalized.repaired;
+
+    if (normalized.week) {
+      weeks[weekKey] = normalized.week;
+    }
+  }
+
+  return { weeks, updatedAt, repaired };
 }
 
 function normalizeSessions(value: unknown): {
@@ -272,57 +352,68 @@ function normalizeAssessment(value: unknown): {
 }
 
 function normalizeProtocolState(value: unknown): NormalizedState | null {
+  if (!isRecord(value) || value.schemaVersion !== 2) {
+    return null;
+  }
+
+  const planner = normalizePlanner(value.planner);
+  const sessions = normalizeSessions(value.sessions);
+  const difficulties = normalizeDifficulties(value.difficulties);
+  const assessment = normalizeAssessment(value.selfAssessment);
+  const updatedAt = readDateTime(value.updatedAt);
+
+  return {
+    state: {
+      schemaVersion: 2,
+      planner: {
+        weeks: planner.weeks,
+        updatedAt: planner.updatedAt,
+      },
+      sessions: sessions.sessions,
+      difficulties: difficulties.difficulties,
+      selfAssessment: assessment.selfAssessment,
+      updatedAt,
+    },
+    repaired:
+      planner.repaired ||
+      sessions.repaired ||
+      difficulties.repaired ||
+      assessment.repaired ||
+      (value.updatedAt !== null && !updatedAt),
+  };
+}
+
+function migrateLegacyState(value: unknown): NormalizedState | null {
   if (!isRecord(value) || value.schemaVersion !== 1) {
     return null;
   }
 
-  let repaired = false;
-
   const plannerValue = isRecord(value.planner) ? value.planner : null;
-  if (!plannerValue) {
-    repaired = true;
-  }
-
-  const completedDaysValue = plannerValue?.completedDays;
-  if (!Array.isArray(completedDaysValue)) {
-    repaired = true;
-  }
-
-  const completedDays = Array.isArray(completedDaysValue)
-    ? TRACKING_DAY_IDS.filter((day) =>
-        completedDaysValue.some((candidate) => candidate === day),
-      )
-    : [];
-
-  if (
-    Array.isArray(completedDaysValue) &&
-    completedDaysValue.some((candidate) => !isTrackingDay(candidate))
-  ) {
-    repaired = true;
-  }
-
+  const completed = readCompletedDays(plannerValue?.completedDays);
   const plannerUpdatedAt = readDateTime(plannerValue?.updatedAt);
-  if (plannerValue?.updatedAt !== null && !plannerUpdatedAt) {
-    repaired = true;
-  }
+  const weekKey = getWeekKey(
+    plannerUpdatedAt ? new Date(plannerUpdatedAt) : undefined,
+  );
+  const weeks: Record<string, PlannerWeek> =
+    completed.completedDays.length > 0
+      ? {
+          [weekKey]: {
+            completedDays: completed.completedDays,
+            updatedAt: plannerUpdatedAt,
+          },
+        }
+      : {};
 
   const sessions = normalizeSessions(value.sessions);
   const difficulties = normalizeDifficulties(value.difficulties);
   const assessment = normalizeAssessment(value.selfAssessment);
   const updatedAt = readDateTime(value.updatedAt);
 
-  repaired =
-    repaired ||
-    sessions.repaired ||
-    difficulties.repaired ||
-    assessment.repaired ||
-    (value.updatedAt !== null && !updatedAt);
-
   return {
     state: {
-      schemaVersion: 1,
+      schemaVersion: 2,
       planner: {
-        completedDays,
+        weeks,
         updatedAt: plannerUpdatedAt,
       },
       sessions: sessions.sessions,
@@ -330,13 +421,20 @@ function normalizeProtocolState(value: unknown): NormalizedState | null {
       selfAssessment: assessment.selfAssessment,
       updatedAt,
     },
-    repaired,
+    repaired:
+      !plannerValue ||
+      completed.repaired ||
+      (plannerValue.updatedAt !== null && !plannerUpdatedAt) ||
+      sessions.repaired ||
+      difficulties.repaired ||
+      assessment.repaired ||
+      (value.updatedAt !== null && !updatedAt),
   };
 }
 
-function backupCorruptData(raw: string): void {
+function backupCorruptData(raw: string, key: string): void {
   try {
-    window.localStorage.setItem(CORRUPT_STORAGE_KEY, raw);
+    window.localStorage.setItem(key, raw);
   } catch {
     return;
   }
@@ -346,9 +444,15 @@ export function loadProtocolState(): LoadProtocolResult {
   const initialState = createInitialState();
 
   let raw: string | null;
+  let isLegacy = false;
 
   try {
     raw = window.localStorage.getItem(STORAGE_KEY);
+
+    if (!raw) {
+      raw = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+      isLegacy = Boolean(raw);
+    }
   } catch {
     return {
       state: initialState,
@@ -362,11 +466,15 @@ export function loadProtocolState(): LoadProtocolResult {
     return { state: initialState, notice: null, level: null };
   }
 
+  const backupKey = isLegacy ? LEGACY_CORRUPT_STORAGE_KEY : CORRUPT_STORAGE_KEY;
+
   try {
-    const normalized = normalizeProtocolState(JSON.parse(raw) as unknown);
+    const normalized = isLegacy
+      ? migrateLegacyState(JSON.parse(raw) as unknown)
+      : normalizeProtocolState(JSON.parse(raw) as unknown);
 
     if (!normalized) {
-      backupCorruptData(raw);
+      backupCorruptData(raw, backupKey);
       return {
         state: initialState,
         notice:
@@ -376,7 +484,7 @@ export function loadProtocolState(): LoadProtocolResult {
     }
 
     if (normalized.repaired) {
-      backupCorruptData(raw);
+      backupCorruptData(raw, backupKey);
       return {
         state: normalized.state,
         notice:
@@ -387,7 +495,7 @@ export function loadProtocolState(): LoadProtocolResult {
 
     return { state: normalized.state, notice: null, level: null };
   } catch {
-    backupCorruptData(raw);
+    backupCorruptData(raw, backupKey);
     return {
       state: initialState,
       notice:
@@ -398,7 +506,7 @@ export function loadProtocolState(): LoadProtocolResult {
 }
 
 export function saveProtocolState(
-  state: ProtocolStateV1,
+  state: ProtocolStateV2,
 ): StorageOperationResult {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -415,7 +523,9 @@ export function saveProtocolState(
 export function clearProtocolStorage(): StorageOperationResult {
   try {
     window.localStorage.removeItem(STORAGE_KEY);
+    window.localStorage.removeItem(LEGACY_STORAGE_KEY);
     window.localStorage.removeItem(CORRUPT_STORAGE_KEY);
+    window.localStorage.removeItem(LEGACY_CORRUPT_STORAGE_KEY);
     return { ok: true };
   } catch {
     return {

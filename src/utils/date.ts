@@ -51,6 +51,18 @@ export function startOfWeek(date = new Date()): Date {
   return start;
 }
 
+export function getWeekKey(date = new Date()): string {
+  return toDateInputValue(startOfWeek(date));
+}
+
+export function isValidWeekKey(value: string): boolean {
+  if (!isValidDateInput(value)) {
+    return false;
+  }
+
+  return toDateInputValue(startOfWeek(parseDateInput(value))) === value;
+}
+
 export function isDateInCurrentWeek(value: string): boolean {
   if (!isValidDateInput(value)) {
     return false;
@@ -72,8 +84,8 @@ export function formatDateTimeLabel(value: string): string {
   return dateTimeFormatter.format(new Date(value));
 }
 
-export function formatWeekRange(): string {
-  const start = startOfWeek();
+export function formatWeekRange(weekKey = getWeekKey()): string {
+  const start = isValidWeekKey(weekKey) ? parseDateInput(weekKey) : startOfWeek();
   const end = new Date(start);
   end.setDate(start.getDate() + 6);
 
