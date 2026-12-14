@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import { DifficultyLog } from "../../components/tracking/DifficultyLog";
 import { SelfAssessment } from "../../components/tracking/SelfAssessment";
+import { TrackingReset } from "../../components/tracking/TrackingReset";
 import { Badge } from "../../components/ui/Badge";
 import { Callout } from "../../components/ui/Callout";
 import { Card } from "../../components/ui/Card";
@@ -42,6 +43,8 @@ export function EvaluationSection() {
         <SelfAssessment />
 
         <DifficultyLog />
+
+        <TrackingReset />
 
         <Card tone="muted">
           <div className={shared.cardHead}>

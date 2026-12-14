@@ -1,35 +1,20 @@
 .reset {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem 2rem;
   align-items: center;
-  justify-content: space-between;
-  margin-top: clamp(2rem, 5vw, 3rem);
-  padding: 1.1rem 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-.text {
-  max-width: 680px;
-}
-
-.title {
-  color: var(--color-primary-200);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.text p {
-  margin-top: 0.4rem;
-  color: rgba(255, 255, 255, 0.68);
-  font-size: 0.82rem;
-  line-height: 1.6;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md);
+  background: var(--color-neutral-50);
 }
 
 .feedback {
-  color: #a9e0bf !important;
+  flex: 1 1 240px;
+  color: var(--color-success-700);
+  font-size: 0.78rem;
+  line-height: 1.5;
 }
 
 .trigger {
@@ -39,10 +24,10 @@
   flex-shrink: 0;
   min-height: 42px;
   padding: 0.58rem 0.8rem;
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1px solid var(--color-primary-200);
   border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 255, 255, 0.88);
+  background: var(--color-white);
+  color: var(--color-primary-800);
   font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
@@ -53,20 +38,21 @@
 }
 
 .trigger:hover {
-  border-color: rgba(255, 255, 255, 0.38);
-  background: rgba(255, 255, 255, 0.11);
-  color: var(--color-white);
+  border-color: var(--color-primary-400);
+  background: var(--color-primary-50);
+  color: var(--color-primary-900);
 }
 
 .confirm {
   display: grid;
   gap: 0.55rem;
-  flex-shrink: 0;
+  flex: 1 1 100%;
   max-width: 360px;
   padding: 0.75rem 0.85rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--color-neutral-200);
   border-radius: var(--radius-sm);
-  background: rgba(0, 0, 0, 0.14);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
 }
 
 .confirm p {
@@ -110,19 +96,22 @@
 }
 
 .cancel {
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  background: transparent;
-  color: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--color-neutral-300);
+  background: var(--color-white);
+  color: var(--color-text-secondary);
 }
 
 .cancel:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--color-white);
+  background: var(--color-neutral-50);
+  color: var(--color-text);
 }
 
 @media (max-width: 560px) {
   .reset {
-    align-items: flex-start;
-    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .trigger {
+    justify-content: center;
   }
 }

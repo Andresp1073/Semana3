@@ -97,20 +97,6 @@
   font-size: 0.8rem;
 }
 
-.backToTop {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  min-height: 42px;
-  color: rgba(255, 255, 255, 0.85);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.backToTop:hover {
-  color: var(--color-white);
-}
-
 @media (max-width: 860px) {
   .grid {
     grid-template-columns: 1fr 1fr;

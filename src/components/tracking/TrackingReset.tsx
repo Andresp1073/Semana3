@@ -28,23 +28,12 @@ export function TrackingReset() {
   };
 
   return (
-    <section className={styles.reset} aria-labelledby="tracking-reset-title">
-      <div className={styles.text}>
-        <h2 id="tracking-reset-title" className={styles.title}>
-          Datos de seguimiento
-        </h2>
-        <p>
-          El planificador, las sesiones, las dificultades y la autoevaluación se
-          guardan solo en este navegador. Reiniciar no modifica el contenido
-          académico del sitio.
+    <section className={styles.reset} aria-label="Reiniciar seguimiento">
+      {feedback ? (
+        <p className={styles.feedback} role="status">
+          {feedback}
         </p>
-        {feedback ? (
-          <p className={styles.feedback} role="status">
-            {feedback}
-          </p>
-        ) : null}
-      </div>
-
+      ) : null}
       {isConfirming ? (
         <div
           className={styles.confirm}
