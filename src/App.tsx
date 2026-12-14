@@ -1,5 +1,6 @@
 import { useEffect, type ComponentType, type MouseEvent } from "react";
 import { StorageNotice } from "./components/feedback/StorageNotice";
+import { GeniallyBadge } from "./components/layout/GeniallyBadge";
 import { Footer } from "./components/layout/Footer";
 import { useHashNavigation } from "./hooks/useHashNavigation";
 import { AiSection } from "./sections/ai/AiSection";
@@ -48,6 +49,7 @@ function App() {
         <ActiveSection />
       </main>
       {!isOverview && <Footer />}
+      <GeniallyBadge />
     </ProtocolDataProvider>
   );
 }
