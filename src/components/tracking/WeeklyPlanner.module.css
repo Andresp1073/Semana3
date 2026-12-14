@@ -122,6 +122,17 @@
   line-height: 1.5;
 }
 
+.detail {
+  margin-top: 0.2rem;
+  color: var(--color-text-secondary);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.detail strong {
+  color: var(--color-primary-800);
+}
+
 .toggle {
   display: inline-flex;
   gap: 0.35rem;

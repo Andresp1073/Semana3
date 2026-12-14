@@ -9,7 +9,7 @@ export const toolItems: ToolItem[] = [
       "Organizar el plan semanal, las actividades, los indicadores y las fechas de revisión en una sola vista.",
     value:
       "Facilita ver la relación entre tiempo, tareas y evidencias, y permite compartir el seguimiento con otras personas cuando sea necesario.",
-    url: "https://sheets.google.com/",
+    url: "https://docs.google.com/spreadsheets/d/17VWsJMzqzEmg6or0SoC_5d0QeseGxpLlOWlmJD5a5qk/edit?gid=0#gid=0",
   },
   {
     id: "miro",
@@ -19,25 +19,8 @@ export const toolItems: ToolItem[] = [
       "Representar el flujo del proyecto, ordenar ideas, relacionar conceptos y construir mapas visuales antes de redactar.",
     value:
       "Ayuda a pensar de forma espacial, detectar conexiones y explicar una idea compleja sin perder la visión general.",
-    url: "https://miro.com/",
+    url: "https://miro.com/app/board/uXjVEDLfr_o=/",
   },
-  {
-    id: "vscode",
-    name: "Visual Studio Code",
-    category: "Editor de código",
-    purpose:
-      "Construir y revisar el sitio del protocolo, organizar los archivos del proyecto y detectar errores antes de publicar.",
-    value:
-      "Integra edición, terminal y extensiones de verificación, lo que reduce el cambio constante de herramientas durante el desarrollo.",
-    url: "https://code.visualstudio.com/",
-  },
-];
-
-export const toolSelectionCriteria: string[] = [
-  "Que la función principal responda a una necesidad real del proyecto.",
-  "Que exista una versión gratuita suficiente para el trabajo académico.",
-  "Que permita exportar o respaldar la información en un formato abierto.",
-  "Que su curva de aprendizaje sea razonable para el tiempo disponible.",
 ];
 
 export const toolSafeguards: string[] = [

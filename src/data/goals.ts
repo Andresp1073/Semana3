@@ -1,5 +1,4 @@
 import type {
-  Adjustment,
   Commitment,
   GoalActivity,
   SmartCriterion,
@@ -28,7 +27,7 @@ export const smartCriteria: SmartCriterion[] = [
     name: "Alcanzable",
     question: "¿Es posible con el tiempo y los recursos disponibles?",
     application:
-      "Cinco bloques de 45 a 50 minutos distribuidos de lunes a viernes, sin depender de herramientas pagas.",
+      "Cinco sesiones de 45 a 50 minutos, una cada día de lunes a viernes, con una tarea académica y una nota de cierre.",
   },
   {
     letter: "R",
@@ -57,9 +56,9 @@ export const goalActivities: GoalActivity[] = [
   {
     id: "sesiones",
     activity: "Completar cinco sesiones de estudio",
-    frequency: "Martes a viernes, según el plan",
-    indicator: "Cinco bloques cerrados con una nota breve de cierre",
-    evidence: "Notas fechadas o lista de cierre",
+    frequency: "Una sesión diaria, de lunes a viernes",
+    indicator: "Cinco bloques académicos cerrados con nota breve",
+    evidence: "Cinco notas de cierre con fecha",
   },
   {
     id: "proyecto",
@@ -108,32 +107,5 @@ export const goalReviewSteps: Commitment[] = [
     title: "Al finalizar las dos semanas",
     detail:
       "Valorar si la meta se cumplió, qué estrategia funcionó y qué conviene conservar en el siguiente periodo.",
-  },
-];
-
-export const goalAdjustments: Adjustment[] = [
-  {
-    id: "tiempo",
-    difficulty: "No se completan las cinco sesiones",
-    action:
-      "Revisar si el horario es realista, proteger tres bloques mínimos y redistribuir los otros dos.",
-  },
-  {
-    id: "evidencia",
-    difficulty: "El avance no deja evidencia clara",
-    action:
-      "Definir desde el inicio qué archivo, nota o ejercicio demostrará el resultado de la sesión.",
-  },
-  {
-    id: "dispersion",
-    difficulty: "La sesión se dispersa",
-    action:
-      "Reducir el alcance a una sola tarea y usar un ciclo Pomodoro antes de ampliar el trabajo.",
-  },
-  {
-    id: "meta",
-    difficulty: "La meta resulta demasiado amplia",
-    action:
-      "Mantener el propósito y dividirlo en entregables semanales más pequeños y verificables.",
   },
 ];

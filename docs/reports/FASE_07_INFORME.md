@@ -6,7 +6,9 @@
 - **Universidad:** Universidad del Cauca
 - **Proyecto integrador:** Sistema inteligente para analizar datos académicos de estudiantes
 - **Fecha del informe:** 13 de diciembre de 2026
-**Estado de la fase:** Completada; commit de cierre pendiente al redactar este informe
+**Estado de la fase:** Ajustes de rúbrica en curso; entrega incompleta
+
+> **Actualización:** La documentación inicial de esta fase se terminó antes de revisar la página frente a la rúbrica. Después se actualizaron el plan semanal, el enfoque individual, las herramientas, la declaración de IA y la matriz. Genially no se utilizó para elaborar el producto; el formato solicitado sigue pendiente y la entrega todavía no está lista.
 
 ---
 
@@ -22,9 +24,9 @@ La fase se apoyó en el estado validado en la Fase 6, cuyo commit `55c69b3` (`te
 
 Se creó documentación en español para el proyecto, el uso del sitio, el sustento académico, las evidencias, la entrega y la rúbrica. También se revisó el contenido real de la interfaz y se repitieron las verificaciones técnicas.
 
-Restricciones mantenidas:
+Restricciones mantenidas en la actualización:
 
-- Sin cambios en el contenido académico ni en la identidad del autor.
+- Se conserva la identidad del autor; el contenido relacionado con la rúbrica sí fue actualizado.
 - Sin nuevas dependencias.
 - Sin backend, cuentas ni servicios externos de datos.
 - Sin despliegue ni publicación.
@@ -50,6 +52,10 @@ Restricciones mantenidas:
 12. Verificación de enlaces relativos, archivos y ausencia de secretos.
 13. Ejecución de typecheck, lint y build.
 14. Creación del presente informe.
+15. Revisión de coherencia con la rúbrica e identificación de brechas en Genially, colaboración, seguimiento y declaración de IA.
+16. Actualización del plan de cinco sesiones, el enfoque individual y los enlaces de herramientas.
+17. Actualización del README, la documentación académica, la matriz y la lista de verificación.
+18. Implementación de un mapa radial interactivo y responsive para navegar las ocho rutas del sitio.
 
 ---
 
@@ -69,7 +75,7 @@ Restricciones mantenidas:
 
 ### 4.2 Archivos modificados
 
-No se modificó ningún archivo de la aplicación. Los cambios se limitan a documentación.
+En la actualización posterior se modificaron archivos de contenido y presentación, además de la documentación. La verificación técnica del estado actualizado se registra en la sección 12.
 
 ### 4.3 Archivos eliminados
 
@@ -130,13 +136,13 @@ La documentación desarrolla:
 - Meta SMART, actividades, indicadores y evidencias.
 - Compromisos y protocolo de colaboración.
 - Comunidad de aprendizaje.
-- Herramientas digitales y criterios de selección.
-- Uso responsable de IA.
-- Autoevaluación, coevaluación prevista y mejora continua.
+- Herramientas digitales y medidas de cuidado.
+- Declaración de uso de IA y revisión realizada.
+- Autoevaluación, dificultades y mejora continua.
 - Articulación con la guía anterior y el proyecto integrador.
 - Alcance, límites y responsabilidades.
 
-El documento aclara que el trabajo es individual, que la coevaluación no se realizó y que el material no se presenta como una “versión 3.0” de la guía anterior.
+El documento presenta la actividad como individual y registra las acciones realizadas sin atribuir reuniones ni aportes grupales. Tampoco presenta el material como una “versión 3.0” de la guía anterior.
 
 ---
 
@@ -146,10 +152,10 @@ La declaración se mantiene en la sección `IA` y se amplía en la documentació
 
 | Herramienta | Uso declarado | Modelo |
 |---|---|---|
-| ChatGPT | Estructuración de ideas, revisión de redacción, preguntas de estudio y comparación de alternativas. | No especificado en el proyecto. |
-| OpenCode | Implementación de interfaz, revisión de estilos, detección de errores de tipos y apoyo a verificaciones técnicas. | `opencode/big-pickle`. |
+| ChatGPT | Lo utilicé como apoyo; revisé sus sugerencias con la rúbrica y corregí alucinaciones que no correspondían a la actividad. | Predeterminado/estándar. |
+| Copilot en VS Code | Lo utilicé para actualizar técnicamente el sitio y su documentación. | Predeterminado/estándar. |
 
-Se declaran los aportes, la revisión humana, los principios de transparencia y verificación, y la responsabilidad final del estudiante. No se inventan modelos, citas o resultados. No se atribuye a la IA la autoría del protocolo ni una aprobación académica.
+Revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad. Los modelos se declaran como predeterminados/estándar.
 
 ---
 
@@ -168,7 +174,7 @@ Las imágenes no fueron alteradas. Sus dimensiones son 1440 px de ancho en escri
 
 ## 10. Matriz de cumplimiento
 
-La matriz usa los estados `Cumple`, `Cumple parcialmente` y `Pendiente de validación`. Relaciona:
+La matriz usa los estados `Cumple`, `Cumple parcialmente`, `Pendiente de validación` y `Pendiente de completar`. Relaciona:
 
 - Integración temática y recursos visuales.
 - Gestión colaborativa y herramientas digitales.
@@ -178,7 +184,7 @@ La matriz usa los estados `Cumple`, `Cumple parcialmente` y `Pendiente de valida
 - Evidencias y documentación.
 - Formato de entrega.
 
-La gestión colaborativa queda en `Cumple parcialmente` porque el trabajo es individual y la coevaluación no se realizó. El formato web queda `Pendiente de validación` por la consigna original en Genially. La matriz no asigna una calificación.
+La actividad es individual; no se atribuyen experiencias grupales. El formato queda pendiente porque no se elaboró el producto Genially solicitado. La matriz no asigna una calificación.
 
 ---
 
@@ -203,17 +209,17 @@ La lista cubre contenido académico, documentación, funcionalidad, verificació
 
 | Comando | Resultado |
 |---|---|
-| `npm run typecheck` | Exit 0; sin errores. |
-| `npm run lint` | Exit 0; sin errores ni advertencias. |
-| `npm run build` | Exit 0; 2287 módulos transformados; build en 1.04 s. |
+| `npm run typecheck` | Incluido en `npm run build`; TypeScript finalizó sin errores. |
+| `npm run lint` | Ejecutado después de los ajustes; exit 0, sin errores ni advertencias. |
+| `npm run build` | Ejecutado después de los ajustes; exit 0, 2287 módulos transformados; build en 1.10 s. |
 
 ### 12.3 Artefactos del build
 
 | Archivo | Tamaño | Gzip |
 |---|---:|---:|
 | `dist/index.html` | 0.86 kB | 0.48 kB |
-| `dist/assets/index-BHj6EN8R.css` | 58.06 kB | 10.24 kB |
-| `dist/assets/index--j9KuXpp.js` | 337.19 kB | 102.29 kB |
+| `dist/assets/index-D6j2YcsU.css` | 58.22 kB | 10.26 kB |
+| `dist/assets/index-b3RaoDDx.js` | 335.32 kB | 101.74 kB |
 
 ### 12.4 Resultados heredados de la Fase 6
 
@@ -224,7 +230,7 @@ La lista cubre contenido académico, documentación, funcionalidad, verificació
 | Pruebas de producción | 20/20 |
 | Errores de consola, excepciones o red | 0 |
 
-La Fase 7 no repitió las suites funcionales y de navegador. Repitió las verificaciones estáticas y el build, y comprobó la existencia y coherencia de la documentación. Los resultados de la Fase 6 se conservan como evidencia de la validación integral.
+La revisión posterior volvió a ejecutar lint y build/typecheck. Las suites funcionales y de navegador 219/219, 936/936 y 20/20 son resultados heredados de la Fase 6, no pruebas repetidas después de los cambios actuales.
 
 ---
 
@@ -234,16 +240,14 @@ La Fase 7 no repitió las suites funcionales y de navegador. Repitió las verifi
 |---|---|
 | Rama | `master` |
 | Commit base confirmado | `55c69b3` — `test: validate academic protocol and fix integration issues` |
-| Archivos de aplicación modificados | 0 |
+| Archivos de aplicación modificados | Se actualizaron contenido y componentes en la revisión posterior; ver `git status` para el total vigente. |
 | Archivos de documentación nuevos | 7 |
 | Informes 1 a 6 | Sin cambios |
 | Remotos | Ninguno |
 | Despliegue | No realizado |
-| Mensaje de cierre | `docs: complete academic protocol documentation and delivery` |
+| Commit de cierre | No creado; esta actualización no solicita un commit. |
 
-El commit de cierre se ejecuta después de redactar este informe y de completar la lista de verificación. El hash abreviado se confirma en el historial de Git con `git log -1 --oneline` y se informa en la respuesta final de la entrega.
-
-> Un commit no puede contener su propio hash sin cambiar el contenido que lo produce. Por eso este informe registra el mensaje exacto y la rama; el identificador abreviado definitivo se verifica en el historial después de ejecutar el cierre.
+El informe describe el estado de trabajo actual; el repositorio conserva los cambios sin commit.
 
 ---
 
@@ -254,21 +258,21 @@ El commit de cierre se ejecuta después de redactar este informe y de completar 
 - La revisión visual humana de las capturas sigue pendiente.
 - No se ejecutó una auditoría formal con axe o Lighthouse.
 - La persistencia es local al navegador; no existe sincronización entre dispositivos.
-- El modelo de ChatGPT no está especificado en el proyecto.
-- El cambio de formato de Genially a web no está confirmado por el docente.
+- Los modelos de ChatGPT y Copilot se declaran como predeterminados/estándar.
+- Revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad; no se atribuyen aprendizajes no confirmados.
+- Genially no se utilizó para elaborar el producto solicitado.
 
 ### 14.2 Pendientes externos
 
-- Confirmar con el docente la aceptación del formato web.
+- Personalizar y probar los ocho puntos interactivos de Genially y comprobar el recorrido de cinco minutos.
 - Revisar visualmente las nueve capturas.
 - Ejecutar axe o Lighthouse si se solicita.
-- Realizar una coevaluación real en un futuro trabajo de equipo.
 - Decidir si se autoriza un despliegue estático futuro.
 
 ---
 
 ## 15. Conclusión
 
-La Fase 7 queda completada. El proyecto cuenta con README, manual de usuario, documentación académica, índice de evidencias, lista de verificación, matriz de rúbrica e informe de cierre. La documentación se contrastó con el contenido y los controles reales de la aplicación, y las verificaciones estáticas y el build finalizaron sin errores.
+La documentación inicial de la Fase 7 fue elaborada, pero los ajustes posteriores de rúbrica siguen abiertos. El proyecto cuenta con README, manual, documentación académica, índice de evidencias, lista de verificación, matriz e informe; aún no cuenta con el producto Genially solicitado.
 
-No se modificó la aplicación, no se añadieron dependencias y no se alteraron los informes anteriores. El cierre mantiene pendientes las decisiones que corresponden al docente y la revisión humana que no puede sustituirse con una comprobación automatizada.
+No se añadieron dependencias ni se alteraron los informes de las fases 1 a 6. El cierre requiere terminar y probar la infografía y ejecutar las verificaciones técnicas sobre el estado actual.

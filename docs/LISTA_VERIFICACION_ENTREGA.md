@@ -1,6 +1,6 @@
 # Lista de verificación de entrega
 
-- **Proyecto:** Protocolo personal de gestión del tiempo y metas de aprendizaje
+- **Proyecto:** Plan semanal y seguimiento de metas — FISH I
 - **Fase:** 7 — documentación y preparación de la entrega
 **Fecha:** 13 de diciembre de 2026
 
@@ -11,17 +11,18 @@ Marcar únicamente los aspectos comprobados. Los elementos que dependen de una r
 ## 1. Contenido académico
 
 - [x] La portada presenta el propósito del protocolo y su relación con el aprendizaje autónomo.
-- [x] La sección `Tiempo` integra organización semanal, técnica Pomodoro, principios y ajustes.
+- [x] La sección `Tiempo` integra organización semanal, técnica Pomodoro y principios de priorización.
 - [x] La sección `Metas` presenta una meta SMART con criterios, actividades, indicadores y evidencias.
-- [x] La sección `Colaboración` incluye compromisos y un protocolo de seis pasos.
+- [x] La sección `Colaboración` registra las acciones realizadas y las evidencias del trabajo individual.
 - [x] La sección `Comunidad` explica el ciclo de compartir, interactuar, retroalimentar y mejorar.
-- [x] La sección `Herramientas` analiza Google Sheets, Miro y Visual Studio Code.
-- [x] La sección `IA` declara herramientas, aportes, validación humana, principios y límites.
-- [x] La sección `Evaluación` contiene cinco preguntas, dificultades, criterios de coevaluación y mejora.
+- [x] La sección `Herramientas` enlaza Google Sheets y Miro, las herramientas utilizadas, y mantiene medidas de uso responsable.
+- [x] La sección `IA` declara en primera persona el uso de ChatGPT y Copilot con modelos predeterminados/estándar.
+- [x] La sección `Evaluación` contiene cinco preguntas de autoevaluación, dificultades y mejora continua.
 - [x] El contenido se articula con la guía anterior sin presentarse como una “versión 3.0”.
-- [x] El trabajo se declara individual y no se inventan integrantes, reuniones ni coevaluaciones.
-- [x] La coevaluación se presenta como estrategia futura, no como actividad realizada.
-- [x] Se advierte que la consigna original pedía Genially y que el formato web requiere confirmación docente.
+- [x] Se aclara que no se documentan reuniones, aportes ni coevaluaciones grupales en esta actividad individual.
+- [x] Se aclara que esta entrega individual no incluye reuniones, aportes ni coevaluaciones grupales.
+- [x] Se aclara que la web apoya el protocolo, pero no sustituye el Genially solicitado.
+- [ ] Personalizar la plantilla Genially, revisar los ocho botones y comprobar que el recorrido dure como máximo cinco minutos.
 
 ---
 
@@ -42,7 +43,7 @@ Marcar únicamente los aspectos comprobados. Los elementos que dependen de una r
 ## 3. Funcionalidad del sitio
 
 - [x] Las ocho rutas (`Inicio`, `Tiempo`, `Metas`, `Colaboración`, `Comunidad`, `Herramientas`, `IA`, `Evaluación`) están disponibles.
-- [x] La navegación de escritorio y el menú móvil funcionan con teclado y ratón.
+- [x] El mapa radial permite acceder a las siete secciones y cada página ofrece regreso al mapa.
 - [x] El planificador permite marcar y desmarcar actividades de la semana actual.
 - [x] El historial semanal conserva las semanas anteriores sin permitir editarlas.
 - [x] El registro de sesiones valida fecha y nota, y conserva los ocho registros más recientes visibles.
@@ -65,7 +66,7 @@ Marcar únicamente los aspectos comprobados. Los elementos que dependen de una r
 - [x] La Fase 6 registró 936/936 comprobaciones responsive y de accesibilidad.
 - [x] La Fase 6 registró 20/20 comprobaciones de producción.
 - [x] No se añadieron dependencias innecesarias.
-- [x] No se modificó el contenido académico ni la identidad del autor.
+- [x] La identidad del autor se mantiene; el contenido relacionado con la rúbrica se actualizó.
 - [x] No se realizó un despliegue no autorizado.
 
 ---
@@ -83,19 +84,14 @@ Marcar únicamente los aspectos comprobados. Los elementos que dependen de una r
 
 ## 6. Pendientes de revisión externa
 
-- [ ] Confirmar con el docente si la aplicación web sustituye aceptablemente la infografía en Genially.
+- [ ] Personalizar la plantilla Genially, revisar los ocho botones y comprobar que el recorrido dure como máximo cinco minutos.
+- [x] Registrar que revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad.
+- [ ] Revisar el Genially personalizado antes de compartir o entregar.
 - [ ] Realizar una revisión visual humana de las nueve capturas.
 - [ ] Ejecutar una auditoría formal con axe o Lighthouse si el docente la solicita.
-- [ ] Realizar una coevaluación real en un futuro trabajo de equipo.
 
 ---
 
-## 7. Nota de cierre
+## 7. Estado de cierre
 
-El commit de cierre se ejecuta después de completar esta lista y de verificar el estado del repositorio. Su mensaje previsto es:
-
-```text
-docs: complete academic protocol documentation and delivery
-```
-
-La confirmación del commit y del estado final se registra en el [informe de la Fase 7](reports/FASE_07_INFORME.md) y en el historial de Git.
+La entrega sigue incompleta mientras el Genially no esté personalizado. No se creó un commit de cierre.

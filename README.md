@@ -1,10 +1,10 @@
-# Protocolo personal de gestión del tiempo y metas de aprendizaje
+# Plan semanal y seguimiento de metas — FISH I
 
 Aplicación web interactiva desarrollada para la asignatura **FISH I – Técnicas de Aprendizaje Autónomo** del programa **Ingeniería en Inteligencia Artificial y Ciencia de Datos** de la **Universidad del Cauca**.
 
-El sitio convierte el protocolo académico en un recorrido de ocho rutas: presenta los temas de la semana, permite consultar la propuesta de organización, registrar el seguimiento personal y cerrar con una autoevaluación. El trabajo fue elaborado de forma individual y se articula con el proyecto integrador **Sistema inteligente para analizar datos académicos de estudiantes**.
+El sitio organiza un plan de trabajo **individual** en ocho rutas y permite registrar el seguimiento personal en el navegador. La sección de colaboración documenta las acciones individuales realizadas y las evidencias del producto, sin atribuir reuniones, aportes ni coevaluaciones de equipo. El proyecto se articula con el integrador **Sistema inteligente para analizar datos académicos de estudiantes**.
 
-> **Nota sobre el formato.** La consigna original solicitaba una infografía interactiva en Genially. Este entregable es una aplicación web en React. El cambio de formato debe confirmarse con el docente; el proyecto no afirma que la sustitución esté autorizada.
+> **Estado del producto solicitado.** La consigna pide una infografía interactiva en Genially, pero esa herramienta no se utilizó ni se incluye en la sección Herramientas. Esta aplicación React sirve como apoyo al protocolo, no como sustitución aprobada del Genially; el formato solicitado sigue pendiente.
 
 ---
 
@@ -101,18 +101,18 @@ npm run lint
 
 ## 5. Las ocho secciones del sitio
 
-La navegación superior y el menú móvil permiten acceder a las siguientes rutas:
+La portada ofrece el mapa radial; cada botón abre una sección y el botón `Volver al mapa radial` permite regresar para elegir otra:
 
 | N.º | Ruta | Sección | Contenido principal |
 |---|---|---|---|
-| 1 | `#inicio` | Inicio | Portada, propósito del protocolo, datos académicos, tres destacados y accesos a “Explorar las secciones” y “Ver meta SMART”. |
-| 2 | `#tiempo` | Organización del tiempo | Propuesta semanal de cinco bloques de 45 a 50 minutos, ciclos Pomodoro, principios de priorización y ajustes; incluye el planificador semanal interactivo. |
+| 1 | `#inicio` | Inicio | Solo el mapa radial interactivo con siete botones para abrir las secciones académicas. |
+| 2 | `#tiempo` | Organización del tiempo | Propuesta semanal de cinco bloques de 45 a 50 minutos, ciclos Pomodoro y principios de priorización; incluye el planificador semanal interactivo. |
 | 3 | `#metas` | Gestión y seguimiento de metas | Meta SMART a dos semanas, criterios, actividades, indicadores, evidencias y registro de sesiones. |
-| 4 | `#colaboracion` | Colaboración | Compromisos personales y protocolo de seis pasos para el trabajo académico en equipo. |
+| 4 | `#colaboracion` | Colaboración | Acciones realizadas individualmente y evidencias del producto. |
 | 5 | `#comunidad` | Comunidad de aprendizaje | Ciclo para compartir, interactuar, retroalimentar y mejorar, además de prácticas de participación. |
-| 6 | `#herramientas` | Herramientas digitales | Google Sheets, Miro y Visual Studio Code, con criterios de selección y medidas de cuidado. |
-| 7 | `#ia` | Uso responsable de IA | Herramientas declaradas, aportes, revisión humana, principios y declaración de uso. |
-| 8 | `#evaluacion` | Evaluación y reflexión | Cinco preguntas de autoevaluación, criterios de coevaluación, ciclo de mejora y registro de dificultades. |
+| 6 | `#herramientas` | Herramientas digitales | Google Sheets y Miro como herramientas utilizadas; incluye medidas de uso responsable. |
+| 7 | `#ia` | Declaración de uso de IA | Herramientas declaradas, aportes y revisión realizada durante la actividad. |
+| 8 | `#evaluacion` | Evaluación y reflexión | Cinco preguntas de autoevaluación, ciclo de mejora y registro de dificultades. |
 
 Las siete secciones académicas son las numeradas de 2 a 8. `Inicio` funciona como portada y ruta de presentación; por eso la aplicación contiene siete secciones de contenido y ocho rutas navegables.
 
@@ -129,6 +129,13 @@ Las siete secciones académicas son las numeradas de 2 a 8. `Inicio` funciona co
 - La semana anterior se conserva como historial de solo lectura.
 - Las semanas vacías no se conservan.
 - La vista se actualiza al recuperar el foco, al cambiar la visibilidad de la pestaña y al comenzar una nueva semana.
+
+### Mapa interactivo
+
+- Presenta las siete secciones académicas en una composición radial con botones de navegación.
+- Cada botón lleva a su sección correspondiente y expone una descripción accesible; el mapa no tiene un botón redundante para volver a sí mismo.
+- En pantallas pequeñas, la composición pasa a una cuadrícula de dos columnas.
+- Al volver desde cualquier sección, el mapa queda listo para elegir otra ruta.
 
 ### Registro de sesiones
 
@@ -223,7 +230,10 @@ El contenido académico está separado de la presentación en `src/data/`. El es
 
 - El proyecto no incluye backend, autenticación, base de datos remota ni trabajo colaborativo en tiempo real.
 - El seguimiento es personal y local al navegador.
-- El formato de entrega debe confirmarse con el docente respecto de la consigna original en Genially.
+- El borrador de Genially aún no está personalizado ni publicado; revisar botones, contenido y duración antes de entregarlo.
+- El mapa interactivo del sitio facilita la navegación, pero no sustituye el Genially solicitado sin autorización docente.
+- La actividad es individual; la sección de colaboración registra acciones realizadas y no atribuye trabajo en equipo.
+- La declaración de IA registra que revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad.
 - La revisión visual humana de las capturas y una auditoría formal con axe o Lighthouse quedan como verificaciones complementarias.
 - No se realizó despliegue ni publicación del sitio.
 - La responsabilidad sobre el contenido, las decisiones académicas y el uso de herramientas de IA corresponde al estudiante.
@@ -232,10 +242,8 @@ El contenido académico está separado de la presentación en `src/data/`. El es
 
 ## 11. Uso responsable de inteligencia artificial
 
-La declaración completa se encuentra en la sección `#ia` y en la [documentación académica](docs/DOCUMENTACION_ACADEMICA.md). En síntesis:
+La sección `#ia` declara en primera persona el uso de las herramientas:
 
-- **ChatGPT** se utilizó como apoyo para estructurar ideas, revisar redacción y proponer preguntas de estudio. El modelo específico no está registrado en el proyecto.
-- **OpenCode** (`opencode/big-pickle`) se utilizó como asistencia de desarrollo para implementar la interfaz, revisar estilos, detectar errores de tipos y apoyar la ejecución de verificaciones técnicas.
-- Las propuestas se contrastaron con las instrucciones de la asignatura y el estado real del proyecto.
-- No se aceptaron datos, citas o resultados sin revisión.
-- La selección del contenido y la responsabilidad final son humanas.
+- Utilicé ChatGPT con el modelo predeterminado/estándar.
+- Utilicé Copilot en VS Code con el modelo predeterminado/estándar para actualizar técnicamente el sitio y su documentación.
+- Revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad.

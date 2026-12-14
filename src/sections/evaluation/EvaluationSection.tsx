@@ -2,7 +2,6 @@ import {
   BookOpen,
   CheckCircle2,
   RefreshCcw,
-  Scale,
   Sparkles,
 } from "lucide-react";
 import { DifficultyLog } from "../../components/tracking/DifficultyLog";
@@ -11,26 +10,17 @@ import { Badge } from "../../components/ui/Badge";
 import { Callout } from "../../components/ui/Callout";
 import { Card } from "../../components/ui/Card";
 import { Cycle } from "../../components/ui/Cycle";
-import { DataTable, type DataColumn } from "../../components/ui/DataTable";
 import { SectionContainer } from "../../components/ui/SectionContainer";
 import {
   closingIdeas,
-  coEvaluationCriteria,
   improvementCycle,
   previousGuideLinks,
 } from "../../data/evaluation";
 import { protocolSections } from "../../data/sections";
-import type { EvaluationCriterion } from "../../types/content";
 import shared from "../shared.module.css";
 import styles from "./EvaluationSection.module.css";
 
 const meta = protocolSections.evaluacion;
-
-const columns: DataColumn<EvaluationCriterion>[] = [
-  { key: "criterion", header: "Criterio" },
-  { key: "observable", header: "Qué se observa" },
-  { key: "indicator", header: "Indicador de referencia" },
-];
 
 export function EvaluationSection() {
   return (
@@ -75,27 +65,6 @@ export function EvaluationSection() {
             />
           </div>
         </Card>
-
-        <div className={styles.tableBlock}>
-          <div className={styles.sectionHeading}>
-            <span className={shared.iconWrap} aria-hidden="true">
-              <Scale size={22} strokeWidth={1.8} />
-            </span>
-            <div>
-              <Badge tone="neutral">Trabajo futuro</Badge>
-              <h3 className={shared.cardTitle}>Criterios de coevaluación</h3>
-              <p className={shared.cardText}>
-                Se aplicarían cuando exista una actividad colaborativa real. No
-                se simulan compañeros, puntajes ni juicios sobre otras personas.
-              </p>
-            </div>
-          </div>
-          <DataTable
-            caption="Criterios para una coevaluación futura"
-            columns={columns}
-            rows={coEvaluationCriteria}
-          />
-        </div>
 
         <div>
           <div className={styles.guideHeading}>

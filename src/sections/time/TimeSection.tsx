@@ -16,7 +16,6 @@ import { SectionContainer } from "../../components/ui/SectionContainer";
 import { protocolSections } from "../../data/sections";
 import {
   pomodoroSteps,
-  timeAdjustments,
   timePrinciples,
   weeklyPlan,
 } from "../../data/time";
@@ -176,18 +175,6 @@ export function TimeSection() {
               </div>
             </div>
             <CheckList items={applicationSteps} />
-          </Card>
-          <Card tone="muted">
-            <div className={shared.cardHead}>
-              <span className={shared.iconWrap} aria-hidden="true">
-                <Info size={22} strokeWidth={1.8} />
-              </span>
-              <div>
-                <Badge tone="warning">Ajustes</Badge>
-                <h3 className={shared.cardTitle}>Cuando el plan no se cumple</h3>
-              </div>
-            </div>
-            <CheckList items={timeAdjustments} compact />
           </Card>
         </div>
       </div>

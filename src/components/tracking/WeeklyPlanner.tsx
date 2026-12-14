@@ -107,6 +107,12 @@ export function WeeklyPlanner() {
                   <span className={styles.duration}>{day.duration}</span>
                 </div>
                 <p className={styles.activity}>{day.activity}</p>
+                <p className={styles.detail}>
+                  <strong>Técnica:</strong> {day.technique}
+                </p>
+                <p className={styles.detail}>
+                  <strong>Resultado esperado:</strong> {day.expected}
+                </p>
               </div>
               <button
                 type="button"

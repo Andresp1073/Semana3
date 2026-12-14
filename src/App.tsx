@@ -1,7 +1,6 @@
 import { useEffect, type ComponentType, type MouseEvent } from "react";
 import { StorageNotice } from "./components/feedback/StorageNotice";
 import { Footer } from "./components/layout/Footer";
-import { Header } from "./components/layout/Header";
 import { useHashNavigation } from "./hooks/useHashNavigation";
 import { AiSection } from "./sections/ai/AiSection";
 import { CollaborationSection } from "./sections/collaboration/CollaborationSection";
@@ -28,6 +27,7 @@ const sectionViews: Record<SectionId, ComponentType> = {
 function App() {
   const activeId = useHashNavigation();
   const ActiveSection = sectionViews[activeId];
+  const isOverview = activeId === "inicio";
 
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
@@ -43,12 +43,11 @@ function App() {
       <a href="#contenido" className="skipLink" onClick={handleSkipLink}>
         Saltar al contenido
       </a>
-      <Header />
       <main id="contenido" tabIndex={-1}>
-        <StorageNotice />
+        {!isOverview && <StorageNotice />}
         <ActiveSection />
       </main>
-      <Footer />
+      {!isOverview && <Footer />}
     </ProtocolDataProvider>
   );
 }

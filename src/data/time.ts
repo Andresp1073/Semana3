@@ -5,9 +5,9 @@ export const weeklyPlan: WeekBlock[] = [
     id: "lunes",
     day: "Lunes",
     duration: "45 min",
-    activity: "Revisar pendientes y priorizar la semana",
-    technique: "Planificación breve",
-    expected: "Tres prioridades y una agenda clara",
+    activity: "Planificar la semana y estudiar un tema prioritario",
+    technique: "Planificación breve + Pomodoro 25/5",
+    expected: "Tres prioridades y una tarea académica iniciada",
   },
   {
     id: "martes",
@@ -37,9 +37,9 @@ export const weeklyPlan: WeekBlock[] = [
     id: "viernes",
     day: "Viernes",
     duration: "45 min",
-    activity: "Revisar el avance y ajustar la próxima semana",
-    technique: "Revisión semanal",
-    expected: "Ajustes definidos y siguiente paso escrito",
+    activity: "Cerrar una tarea y revisar el avance para ajustar la próxima semana",
+    technique: "Cierre activo + revisión semanal",
+    expected: "Un producto registrado, ajustes y siguiente paso",
   },
 ];
 
@@ -89,11 +89,4 @@ export const timePrinciples: Commitment[] = [
     detail:
       "Cada sesión termina anotando el próximo paso concreto. Así la siguiente sesión puede comenzar sin dudas.",
   },
-];
-
-export const timeAdjustments: string[] = [
-  "Si se cruza una entrega, mover el bloque antes que eliminarlo.",
-  "Si una tarea ocupa más de dos sesiones, dividirla en pasos más pequeños.",
-  "Si aparecen muchas interrupciones, reducir el ciclo a 20 minutos durante esa semana.",
-  "Si la fatiga es constante, revisar la carga total y proteger al menos tres sesiones semanales.",
 ];

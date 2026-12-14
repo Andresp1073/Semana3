@@ -9,7 +9,7 @@ export const protocolSections: Record<ContentSectionId, SectionMeta> = {
     number: 1,
     title: "Organización del tiempo",
     summary:
-      "Una propuesta semanal de cinco bloques y ciclos Pomodoro para proteger la concentración, priorizar lo importante y ajustar el plan sin culpa.",
+      "Una propuesta semanal de cinco bloques y ciclos Pomodoro para proteger la concentración y priorizar lo importante.",
   },
   metas: {
     id: "metas",
@@ -21,9 +21,9 @@ export const protocolSections: Record<ContentSectionId, SectionMeta> = {
   colaboracion: {
     id: "colaboracion",
     number: 3,
-    title: "Aprendizaje colaborativo y trabajo académico",
+    title: "Aprendizaje colaborativo como competencia",
     summary:
-      "Compromisos personales y un protocolo de seis pasos para participar con responsabilidad cuando el trabajo académico requiera un equipo.",
+      "Registro del trabajo realizado individualmente: organización, desarrollo del recurso interactivo y revisión de contenido con la rúbrica.",
   },
   comunidad: {
     id: "comunidad",
@@ -37,20 +37,20 @@ export const protocolSections: Record<ContentSectionId, SectionMeta> = {
     number: 5,
     title: "Herramientas digitales",
     summary:
-      "Google Sheets, Miro y Visual Studio Code como apoyos complementarios para planificar, organizar ideas y construir el producto web del proyecto.",
+      "Google Sheets para organizar el plan semanal y Miro para representar visualmente las ideas del proyecto.",
   },
   ia: {
     id: "ia",
     number: 6,
-    title: "Uso crítico y responsable de la inteligencia artificial",
+    title: "Declaración de uso de inteligencia artificial",
     summary:
-      "ChatGPT y OpenCode como apoyos para pensar, redactar y desarrollar, siempre con verificación humana, trazabilidad y responsabilidad académica.",
+      "Declaración de las herramientas de IA utilizadas y de la revisión aplicada al contenido.",
   },
   evaluacion: {
     id: "evaluacion",
     number: 7,
-    title: "Evaluación, coevaluación y mejora continua",
+    title: "Autoevaluación y mejora continua",
     summary:
-      "Cinco preguntas de autoevaluación, criterios de coevaluación y un ciclo de mejora que conecta la organización del tiempo con la guía anterior.",
+      "Cinco preguntas de autoevaluación, registro de dificultades y un ciclo de mejora aplicado al plan individual.",
   },
 };

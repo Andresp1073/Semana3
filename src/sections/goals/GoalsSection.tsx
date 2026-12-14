@@ -1,11 +1,9 @@
 import {
-  Activity,
   CalendarCheck,
   CheckCircle2,
   ListChecks,
   SearchCheck,
   Target,
-  Wrench,
 } from "lucide-react";
 import { StudySessions } from "../../components/tracking/StudySessions";
 import { Badge } from "../../components/ui/Badge";
@@ -15,7 +13,6 @@ import { DataTable, type DataColumn } from "../../components/ui/DataTable";
 import { SectionContainer } from "../../components/ui/SectionContainer";
 import {
   goalActivities,
-  goalAdjustments,
   goalReviewSteps,
   smartCriteria,
   smartGoal,
@@ -127,55 +124,30 @@ export function GoalsSection() {
 
         <StudySessions />
 
-        <div className={shared.twoCols}>
-          <Card>
-            <div className={shared.cardHead}>
-              <span className={shared.iconWrap} aria-hidden="true">
-                <CalendarCheck size={22} strokeWidth={1.8} />
-              </span>
-              <div>
-                <Badge tone="primary">Seguimiento</Badge>
-                <h3 className={shared.cardTitle}>Cuándo y cómo revisar</h3>
-              </div>
+        <Card>
+          <div className={shared.cardHead}>
+            <span className={shared.iconWrap} aria-hidden="true">
+              <CalendarCheck size={22} strokeWidth={1.8} />
+            </span>
+            <div>
+              <Badge tone="primary">Seguimiento</Badge>
+              <h3 className={shared.cardTitle}>Cuándo y cómo revisar</h3>
             </div>
-            <ol className={styles.reviewList}>
-              {goalReviewSteps.map((step) => (
-                <li key={step.id}>
-                  <span className={shared.number} aria-hidden="true">
-                    {String(goalReviewSteps.indexOf(step) + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <h4>{step.title}</h4>
-                    <p>{step.detail}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </Card>
-
-          <Card tone="muted">
-            <div className={shared.cardHead}>
-              <span className={shared.iconWrap} aria-hidden="true">
-                <Wrench size={22} strokeWidth={1.8} />
-              </span>
-              <div>
-                <Badge tone="warning">Mejora</Badge>
-                <h3 className={shared.cardTitle}>Dificultad y respuesta</h3>
-              </div>
-            </div>
-            <ul className={styles.adjustmentList}>
-              {goalAdjustments.map((adjustment) => (
-                <li key={adjustment.id}>
-                  <Activity size={17} aria-hidden="true" />
-                  <div>
-                    <h4>{adjustment.difficulty}</h4>
-                    <p>{adjustment.action}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </Card>
-        </div>
+          </div>
+          <ol className={styles.reviewList}>
+            {goalReviewSteps.map((step, index) => (
+              <li key={step.id}>
+                <span className={shared.number} aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h4>{step.title}</h4>
+                  <p>{step.detail}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </Card>
       </div>
     </SectionContainer>
   );

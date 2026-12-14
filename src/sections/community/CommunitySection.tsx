@@ -44,10 +44,12 @@ export function CommunitySection() {
       <div className={shared.stack}>
         <Callout tone="idea" title="Aprender también es circular conocimiento">
           <p>
-            Una comunidad de aprendizaje no se limita a recibir ayuda. También
-            implica aportar, escuchar, preguntar y devolver al grupo lo que se
-            aprende. La participación responsable mejora la comprensión propia y
-            la de los demás.
+            Aunque esta entrega es individual, una comunidad de aprendizaje
+            puede formarse alrededor de un objetivo compartido. Para ello, se
+            puede acordar un canal y una frecuencia de intercambio, y cerrar
+            cada semana con una pregunta, un recurso o un avance que reciba
+            retroalimentación. La comunidad se sostiene cuando cada persona
+            aporta y también devuelve el apoyo recibido.
           </p>
         </Callout>
 

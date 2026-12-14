@@ -19,30 +19,29 @@ Este manual describe únicamente controles que existen en la aplicación. El sit
 
 ## Paso 1. Reconocer la estructura de la página
 
-Al abrir la aplicación se muestra la portada `Inicio`, con el título del protocolo, su propósito y tres destacados. La cabecera contiene la marca del proyecto, la navegación y, en pantallas pequeñas, el botón para abrir el menú.
+Al abrir la aplicación se muestra únicamente el mapa radial, ajustado al alto de la pantalla y sin desplazamiento vertical, con siete botones que llevan a las secciones académicas. La cabecera global no se muestra; cada sección ofrece un botón animado para volver al mapa.
 
 Elementos generales:
 
 - **Saltar al contenido:** enlace de accesibilidad que lleva el foco al contenido principal.
-- **Protocolo de aprendizaje:** marca que regresa a `Inicio`.
-- **Menú de navegación:** permite ir a cualquiera de las ocho rutas.
-- **Pie de página:** muestra el contexto académico, el proyecto integrador, el reinicio del seguimiento y el enlace `Volver al inicio`.
+- **Páginas de sección:** muestran su contenido y el botón **Volver al mapa radial**.
+- **Pie de página:** aparece en las páginas de sección con el contexto académico y el reinicio del seguimiento.
 
 > El sitio cambia de sección sin recargar una página nueva. La dirección del navegador conserva el fragmento de la sección, por ejemplo `#tiempo`.
 
 ---
 
-## Paso 2. Navegar entre las ocho secciones
+## Paso 2. Explorar las secciones desde el mapa
 
-En escritorio, usar los enlaces de la barra superior. En pantallas pequeñas:
+Para explorar una sección:
 
-1. Pulsar el botón **Abrir menú de navegación**.
-2. Elegir una sección: `Inicio`, `Tiempo`, `Metas`, `Colaboración`, `Comunidad`, `Herramientas`, `IA` o `Evaluación`.
-3. El menú se cierra después de elegir una opción.
+1. En el mapa radial, pulsar o enfocar con teclado uno de los siete botones.
+2. Se abre la página de esa sección.
+3. Pulsar **Volver al mapa radial** al inicio de la página para elegir otra.
 
-La sección activa se resalta en la navegación. También se puede usar `Volver al inicio` desde el pie de página. El botón del menú móvil cambia a **Cerrar menú de navegación** cuando está abierto, y la tecla `Escape` lo cierra.
+La dirección del navegador conserva el fragmento activo, por ejemplo `#tiempo`. Para cambiar de sección, vuelve primero al mapa y elige otro botón.
 
-> La portada y las siete secciones académicas comparten una sola página. Los botones `Explorar las secciones` y `Ver meta SMART` de la portada llevan a las rutas correspondientes.
+> La portada muestra solo el mapa. Cada ruta presenta una sección por vez y ofrece el botón de regreso para continuar explorando.
 
 ---
 
@@ -193,7 +192,7 @@ Para trasladar el seguimiento a otro equipo no existe una función de exportaci�
 | No se guarda una dificultad | Completar dificultad, situación relacionada y acción de mejora. |
 | Los datos desaparecieron | Confirmar que se usa el mismo navegador y perfil; revisar si se borraron los datos del navegador. |
 | Aparece un aviso de almacenamiento | Leer el mensaje; si el almacenamiento no está disponible, los cambios podrían no persistir. |
-| El menú móvil no se ve | Usar el botón de menú de la cabecera y comprobar que la ventana no esté en ancho de escritorio. |
+| No aparecen los botones de los temas | Volver al mapa radial desde el botón al inicio de la sección. |
 
 ---
 
@@ -202,4 +201,4 @@ Para trasladar el seguimiento a otro equipo no existe una función de exportaci�
 - El seguimiento es personal y local; no sustituye una entrega académica ni una evaluación docente.
 - La referencia de cinco sesiones semanales es una ayuda de organización, no una nota.
 - La aplicación no incluye cuentas, backend, sincronización ni recuperación remota.
-- El formato web debe confirmarse con el docente frente a la consigna original en Genially.
+- El enlace de Genially abre un borrador de plantilla aún sin personalizar. La web acompaña el protocolo y no sustituye el producto Genially solicitado; completar y revisar la infografía antes de entregarla.

@@ -2,7 +2,6 @@ import type {
   AssessmentQuestion,
   Commitment,
   CycleStep,
-  EvaluationCriterion,
 } from "../types/content";
 
 export const selfAssessmentQuestions: AssessmentQuestion[] = [
@@ -71,57 +70,6 @@ export const improvementCycle: CycleStep[] = [
     title: "Mejorar",
     detail:
       "Ajustar el plan, mantener las estrategias efectivas y volver a comenzar el ciclo con información nueva.",
-  },
-];
-
-export const coEvaluationCriteria: EvaluationCriterion[] = [
-  {
-    id: "responsabilidad",
-    criterion: "Responsabilidad",
-    observable:
-      "Asume sus tareas, reconoce errores y cumple los compromisos acordados.",
-    indicator:
-      "Aportes entregados en la fecha y correcciones atendidas.",
-  },
-  {
-    id: "participacion",
-    criterion: "Participación",
-    observable:
-      "Contribuye en las discusiones, propone ideas y facilita el avance del equipo.",
-    indicator:
-      "Intervenciones con contenido y apoyo concreto a una tarea compartida.",
-  },
-  {
-    id: "comunicacion",
-    criterion: "Comunicación",
-    observable:
-      "Expresa ideas con claridad, escucha y avisa a tiempo cuando surge un problema.",
-    indicator:
-      "Mensajes comprensibles, preguntas pertinentes y acuerdos confirmados.",
-  },
-  {
-    id: "cumplimiento",
-    criterion: "Cumplimiento",
-    observable:
-      "Respeta plazos, formatos y decisiones del equipo.",
-    indicator:
-      "Hitos entregados según el calendario y criterios de aceptación.",
-  },
-  {
-    id: "calidad",
-    criterion: "Calidad",
-    observable:
-      "Revisa su trabajo, argumenta sus decisiones y busca mejorar el resultado.",
-    indicator:
-      "Producto claro, coherente y ajustado al objetivo común.",
-  },
-  {
-    id: "disposicion",
-    criterion: "Disposición",
-    observable:
-      "Escucha críticas, colabora y mantiene una actitud respetuosa frente al trabajo conjunto.",
-    indicator:
-      "Respuesta abierta a la retroalimentación y disposición a revisar el propio aporte.",
   },
 ];
 

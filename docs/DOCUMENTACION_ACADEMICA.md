@@ -1,12 +1,12 @@
 # Documentación académica
 
-## Protocolo personal de gestión del tiempo y metas de aprendizaje
+## Plan semanal y seguimiento de metas — FISH I
 
 - **Asignatura:** FISH I – Técnicas de Aprendizaje Autónomo
 - **Programa:** Ingeniería en Inteligencia Artificial y Ciencia de Datos
 - **Universidad:** Universidad del Cauca
 - **Proyecto integrador:** Sistema inteligente para analizar datos académicos de estudiantes
-- **Modalidad:** Desarrollo individual
+- **Modalidad:** Trabajo individual
 **Fase:** 7 — documentación y preparación de la entrega
 
 ---
@@ -17,7 +17,7 @@ Este documento explica los fundamentos académicos del protocolo web desarrollad
 
 El protocolo no se presenta como una receta universal. Es una propuesta personal que convierte conceptos de aprendizaje autónomo en decisiones observables: qué se va a estudiar, cuándo se va a hacer, qué evidencia demostrará el avance, qué dificultad apareció y qué ajuste se aplicará en el siguiente ciclo.
 
-El sitio web organiza esa propuesta en siete secciones académicas y una portada. La aplicación permite consultar el contenido y registrar el seguimiento en el navegador. El seguimiento no genera calificaciones ni sustituye la valoración del docente.
+El sitio web organiza la propuesta en siete secciones académicas y una portada que muestra únicamente el mapa radial de navegación. La aplicación permite consultar cada sección y registrar el seguimiento personal en el navegador. La actividad se desarrolló individualmente; la sección de aprendizaje colaborativo registra las acciones y evidencias del trabajo realizado sin atribuir reuniones, aportes ni coevaluaciones grupales. El seguimiento no genera calificaciones ni sustituye la valoración del docente.
 
 > **Nota de versión.** Este trabajo se articula con la guía de la semana anterior, pero no se presenta como una “versión 3.0” ni como una actualización oficial de ese material. Es un protocolo nuevo, elaborado para esta fase y apoyado en los conceptos previamente trabajados.
 
@@ -34,7 +34,7 @@ La relación se concreta en cuatro decisiones:
 3. **Revisar el proceso:** comparar lo planificado con la evidencia disponible y registrar dificultades.
 4. **Ajustar la estrategia:** modificar el plan sin abandonar el propósito cuando el tiempo o los recursos no sean suficientes.
 
-El protocolo se desarrolló de forma individual. Por tanto, no se atribuyen al trabajo miembros de equipo, reuniones, acuerdos grupales ni coevaluaciones que no hayan ocurrido. La colaboración y la comunidad se abordan como competencias y como un protocolo para futuros trabajos académicos.
+La actividad actual es individual. El documento no atribuye reuniones, aportes ni coevaluaciones grupales. La meta de estudio y el seguimiento del plan semanal son personales.
 
 ---
 
@@ -77,11 +77,11 @@ El protocolo reserva cinco bloques de lunes a viernes:
 
 | Día | Duración | Actividad | Evidencia esperada |
 |---|---:|---|---|
-| Lunes | 45 min | Revisar pendientes y priorizar la semana | Tres prioridades y una agenda clara |
+| Lunes | 45 min | Planificar la semana y estudiar un tema prioritario | Tres prioridades y una tarea académica iniciada |
 | Martes | 50 min | Investigar y estudiar un tema del proyecto | Notas propias y dudas identificadas |
 | Miércoles | 50 min | Resolver ejercicios de programación y bases de datos | Ejercicios resueltos y errores explicados |
 | Jueves | 50 min | Avanzar un componente del proyecto integrador | Un entregable parcial revisable |
-| Viernes | 45 min | Revisar el avance y ajustar la próxima semana | Ajustes definidos y siguiente paso escrito |
+| Viernes | 45 min | Cerrar una tarea y revisar el avance para ajustar la próxima semana | Un producto registrado, ajustes y siguiente paso |
 
 La distribución no busca ocupar todos los espacios disponibles. Busca proteger cinco momentos concretos y evitar que el estudio dependa solo de la urgencia de una entrega.
 
@@ -94,20 +94,11 @@ Los bloques utilizan ciclos de trabajo y descanso:
 - **Descansar:** hacer una pausa de 5 minutos sin revisar redes sociales.
 - **Cerrar el ciclo:** después de cuatro ciclos, tomar un descanso más largo y registrar el avance.
 
-El ciclo puede reducirse a 20 minutos cuando una semana presente muchas interrupciones. La técnica es un apoyo, no una obligación rígida.
-
 ### 4.3 Principios de organización
 
 1. **Una prioridad por bloque.** El bloque se define por la tarea que se quiere terminar, no por la cantidad de tareas que se quieren empezar.
 2. **La tarea exigente primero.** Las actividades que requieren mayor concentración se ubican en el horario de mayor energía.
 3. **Cerrar con el siguiente paso.** Cada sesión termina anotando qué sigue, para que la próxima pueda comenzar sin dudas.
-
-### 4.4 Ajustes previstos
-
-- Si aparece una entrega, mover el bloque antes que eliminarlo.
-- Si una tarea ocupa más de dos sesiones, dividirla en pasos más pequeños.
-- Si aumentan las interrupciones, reducir el ciclo a 20 minutos durante esa semana.
-- Si la fatiga es constante, revisar la carga total y proteger al menos tres sesiones semanales.
 
 El planificador web permite marcar las actividades realizadas y conservar un historial por semana. Esa función ayuda a distinguir entre lo planificado y lo efectivamente cumplido.
 
@@ -125,7 +116,7 @@ La meta del protocolo es:
 |---|---|---|
 | **Específico** | ¿Qué quiero lograr exactamente? | Organizarme y aprender de forma autónoma mediante sesiones, actividades del proyecto y revisión semanal. |
 | **Medible** | ¿Cómo sabré que lo logré? | Cinco sesiones semanales, avances verificables y una evaluación registrada cada semana. |
-| **Alcanzable** | ¿Es posible con el tiempo y los recursos disponibles? | Cinco bloques de 45 a 50 minutos, sin herramientas pagas. |
+| **Alcanzable** | ¿Es posible con el tiempo y los recursos disponibles? | Cinco sesiones de 45 a 50 minutos, una cada día de lunes a viernes, con una tarea académica y una nota de cierre. |
 | **Relevante** | ¿Por qué vale la pena? | Favorece el aprendizaje autónomo, reduce la acumulación de tareas y fortalece el proyecto integrador. |
 | **Temporal** | ¿Cuándo se revisa y cuándo termina? | Dos semanas, con revisión cada viernes y cierre al finalizar el periodo. |
 
@@ -134,7 +125,7 @@ La meta del protocolo es:
 | Actividad | Frecuencia | Indicador | Evidencia |
 |---|---|---|---|
 | Planificar la semana | Lunes, 45 min | Tres prioridades y cinco bloques distribuidos | Plan semanal escrito |
-| Completar cinco sesiones | Martes a viernes | Cinco bloques cerrados con nota breve | Notas fechadas o lista de cierre |
+| Completar cinco sesiones | Una sesión diaria, de lunes a viernes | Cinco bloques académicos cerrados con nota breve | Cinco notas de cierre con fecha |
 | Avanzar el proyecto | Jueves, 50 min | Un avance verificable en el componente elegido | Archivo, ejercicio, borrador o commit |
 | Identificar dificultades | Viernes, 45 min | Al menos una dificultad con su causa probable | Registro de revisión semanal |
 | Ajustar la siguiente semana | Viernes, 45 min | Un cambio justificado en el plan | Plan actualizado |
@@ -146,48 +137,17 @@ La meta del protocolo es:
 - **Cada viernes:** contrastar lo planificado con la evidencia disponible y decidir un ajuste concreto.
 - **Al finalizar las dos semanas:** valorar el cumplimiento, reconocer qué estrategia funcionó y conservarla para el siguiente periodo.
 
-### 5.4 Ajustes ante dificultades
-
-| Dificultad | Acción |
-|---|---|
-| No se completan las cinco sesiones | Revisar si el horario es realista, proteger tres bloques mínimos y redistribuir los otros dos. |
-| El avance no deja evidencia clara | Definir desde el inicio qué archivo, nota o ejercicio demostrará el resultado. |
-| La sesión se dispersa | Reducir el alcance a una sola tarea y usar un ciclo Pomodoro antes de ampliar el trabajo. |
-| La meta resulta demasiado amplia | Mantener el propósito y dividirlo en entregables semanales más pequeños. |
-
 ---
 
 ## 6. Aprendizaje colaborativo y trabajo académico
 
-Aunque esta actividad se desarrolla individualmente, la colaboración sigue siendo una competencia relevante para el estudio y para el futuro ejercicio profesional. El protocolo no simula un equipo: propone compromisos y un procedimiento para cuando el trabajo académico requiera coordinación.
-
-### 6.1 Compromisos personales
-
-- Cumplir los acuerdos de fecha, formato y responsabilidad.
-- Comunicar a tiempo una dificultad.
-- Revisar el propio aporte antes de compartirlo.
-- Escuchar otras perspectivas y pedir aclaraciones.
-- Recibir la crítica sobre el trabajo con apertura.
-- Apoyar sin sustituir el trabajo que corresponde a otra persona.
-
-### 6.2 Protocolo de seis pasos
-
-| Paso | Acción | Resultado esperado |
-|---|---|---|
-| 1 | Definir el objetivo común | Objetivo y entregable acordados |
-| 2 | Asignar roles y responsabilidades | Responsabilidades visibles |
-| 3 | Acordar fechas y canales | Calendario y canal definidos |
-| 4 | Compartir avances y recursos | Aportes disponibles para revisión |
-| 5 | Revisar y retroalimentar | Observaciones y correcciones |
-| 6 | Cerrar y evaluar | Entrega final y balance breve |
-
-La colaboración no consiste en repartir tareas sin contexto. Exige un objetivo compartido, responsabilidades claras, comunicación oportuna y revisión del resultado antes de la entrega.
+La actividad se desarrolló individualmente. Organicé el plan semanal, desarrollé el recurso interactivo, revisé el contenido con la rúbrica y verifiqué los enlaces. No se atribuyen reuniones, aportes ni coevaluaciones grupales.
 
 ---
 
 ## 7. Comunidad de aprendizaje
 
-Una comunidad de aprendizaje convierte los aportes individuales en conocimiento colectivo. El protocolo propone un ciclo de cuatro momentos:
+Para formar una comunidad, convocar a quienes comparten el curso y un objetivo, acordar un canal y una frecuencia de intercambio, y cerrar cada semana con una pregunta, un recurso o un avance que reciba retroalimentación. La comunidad convierte los aportes individuales en conocimiento colectivo mediante un ciclo de cuatro momentos:
 
 1. **Compartir:** poner a disposición un recurso, una duda o un avance comprensible.
 2. **Interactuar:** dialogar, preguntar y contrastar perspectivas.
@@ -201,28 +161,22 @@ Prácticas asociadas:
 - Evitar comparaciones que descalifiquen.
 - Cerrar cada intercambio con una acción concreta o una duda resuelta.
 
-Estas prácticas son aplicables a futuros espacios de estudio, proyectos y comunidades profesionales. En esta entrega no se afirma que se hayan realizado intercambios con una comunidad real.
+Estas prácticas son aplicables a espacios de estudio, proyectos y comunidades profesionales. No se afirma que ya se hayan realizado intercambios con una comunidad real.
 
 ---
 
 ## 8. Herramientas digitales
 
-El protocolo selecciona tres herramientas por su función, disponibilidad gratuita y utilidad para el proyecto.
+Las herramientas utilizadas tuvieron funciones complementarias en el flujo de trabajo:
 
 | Herramienta | Función | Aporte al proyecto |
 |---|---|---|
 | Google Sheets | Hoja de cálculo colaborativa | Organizar el plan semanal, las actividades, los indicadores y las fechas de revisión. |
 | Miro | Pizarra visual colaborativa | Representar el flujo del proyecto y ordenar ideas antes de redactar. |
-| Visual Studio Code | Editor de código | Construir y revisar el sitio, organizar archivos y detectar errores. |
 
-### 8.1 Criterios de selección
+Genially no se incluye como herramienta utilizada. La infografía en ese formato sigue siendo un requisito pendiente de la consigna.
 
-- La función principal debe responder a una necesidad real.
-- Debe existir una versión gratuita suficiente para el trabajo académico.
-- Debe permitir exportar o respaldar la información.
-- La curva de aprendizaje debe ser razonable para el tiempo disponible.
-
-### 8.2 Medidas de cuidado
+### 8.1 Medidas de cuidado
 
 - No compartir datos personales de estudiantes en espacios públicos.
 - Revisar los permisos antes de invitar a otras personas.
@@ -233,65 +187,33 @@ La herramienta no sustituye el criterio académico. Su valor depende de la pregu
 
 ---
 
-## 9. Uso crítico y responsable de la inteligencia artificial
+## 9. Declaración de uso de inteligencia artificial
 
-### 9.1 Herramientas declaradas
+### 9.1 Herramienta registrada en esta fase
 
 | Herramienta | Uso | Modelo |
 |---|---|---|
-| ChatGPT | Estructurar ideas, revisar redacción, proponer preguntas de estudio y comparar alternativas de organización. | No especificado en el proyecto; debe confirmarse en la cuenta utilizada. |
-| OpenCode | Asistencia de desarrollo para implementar la interfaz, revisar estilos, detectar errores de tipos y apoyar verificaciones técnicas. | `opencode/big-pickle`, registrado en la configuración de la sesión. |
+| ChatGPT | Lo utilicé como apoyo; revisé sus sugerencias con la rúbrica y corregí alucinaciones que no correspondían a la actividad. | Predeterminado/estándar. |
+| Copilot en VS Code | Lo utilicé para actualizar técnicamente el sitio y su documentación, manteniendo el enfoque individual. | Predeterminado/estándar. |
 
-### 9.2 Aportes y revisión humana
+### 9.2 Aporte y revisión realizada
 
-| Aporte solicitado | Revisión y decisión humana |
+| Aporte asistido | Revisión y decisión humana |
 |---|---|
-| Organización de las secciones y secuencia entre planificación, ejecución, evaluación y mejora. | Se contrastó con las instrucciones de la fase y con la guía anterior; solo se conservaron las ideas coherentes con el enfoque del curso. |
-| Revisión de claridad, ortografía y tono académico. | Cada sugerencia se reescribió en lenguaje propio y se verificó que no introdujera datos o citas sin respaldo. |
-| Implementación de componentes, estilos responsive y estructura de datos. | Se revisaron los archivos, se ajustaron nombres, estilos y tipos, y se comprobó el resultado en el navegador. |
-| Detección de errores de TypeScript, lint y build. | Las verificaciones se ejecutaron en el entorno local y no se aceptó un resultado sin revisar el comando o la comprobación correspondiente. |
+| ChatGPT: lo utilicé como apoyo durante esta actividad. | Revisé sus sugerencias con la rúbrica y corregí alucinaciones que no correspondían a la actividad. |
+| Copilot en VS Code: lo utilicé para actualizar los textos y el código del sitio a la modalidad individual. | Contrasté los cambios con la rúbrica, verifiqué los enlaces y revisé el contenido. |
 
-### 9.3 Principios
-
-- **Transparencia:** declarar las herramientas, su propósito y sus límites.
-- **Verificación:** ningún dato, cita o resultado es válido solo porque la IA lo propuso.
-- **Autoría académica:** la selección, la argumentación y la responsabilidad final son humanas.
-- **Privacidad:** no compartir información personal, credenciales ni datos sensibles.
-
-### 9.4 Validación aplicada
-
-1. Contrastar la propuesta con la instrucción real.
-2. Verificar nombres, cifras, citas y enlaces.
-3. Reescribir con voz propia.
-4. Probar el resultado cuando afecta el producto.
-5. Descartar sugerencias genéricas o no justificables.
-
-La inteligencia artificial se utilizó como apoyo para pensar y construir. No se le atribuye la autoría del protocolo ni la responsabilidad académica de la entrega.
+La declaración indica los modelos predeterminados/estándar. Revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad.
 
 ---
 
-## 10. Evaluación, coevaluación y mejora continua
+## 10. Autoevaluación y mejora continua
 
-### 10.1 Autoevaluación
+### 10.1 Autoevaluación del trabajo realizado
 
 La autoevaluación se realiza con cinco preguntas de cierre y un registro de dificultades. Su función es observar el proceso, no asignar una nota. Las respuestas se guardan en el navegador y no se envían a otro servicio.
 
-### 10.2 Coevaluación prevista
-
-La coevaluación se plantea como una estrategia futura para cuando el trabajo se desarrolle en equipo. Los criterios son:
-
-| Criterio | Conducta observable | Indicador |
-|---|---|---|
-| Responsabilidad | Asume tareas, reconoce errores y cumple acuerdos. | Aportes entregados a tiempo y correcciones atendidas. |
-| Participación | Contribuye en discusiones y facilita el avance. | Intervenciones con contenido y apoyo concreto. |
-| Comunicación | Expresa ideas con claridad y avisa a tiempo. | Mensajes comprensibles y acuerdos confirmados. |
-| Cumplimiento | Respeta plazos, formatos y decisiones. | Hitos entregados según el calendario. |
-| Calidad | Revisa su trabajo y argumenta decisiones. | Producto claro y ajustado al objetivo. |
-| Disposición | Escucha críticas y mantiene respeto. | Respuesta abierta a la retroalimentación. |
-
-En esta entrega **no se realizó una coevaluación real** porque el trabajo fue individual. Los criterios quedan disponibles como preparación para futuros equipos.
-
-### 10.3 Ciclo de mejora
+### 10.2 Ciclo de mejora
 
 | Etapa | Acción |
 |---|---|
@@ -319,14 +241,14 @@ El protocolo no reemplaza la guía anterior. La usa como punto de partida y la t
 
 ## 12. Alcance, límites y responsabilidad
 
-- El trabajo es individual.
-- No se realizaron reuniones de equipo, coevaluaciones ni actividades comunitarias que puedan atribuirse a esta entrega.
+- La actividad se desarrolló individualmente; se registran las acciones realizadas y no se atribuyen aportes grupales.
+- No se atribuyen reuniones, aportes, coevaluaciones ni actividades comunitarias que no se hayan documentado.
 - El sitio no incluye backend, cuentas, autenticación ni sincronización.
 - El seguimiento se guarda solo en el navegador utilizado.
 - La referencia de cinco sesiones es una meta de organización, no una calificación.
-- La declaración de IA se basa en el uso real registrado en el proyecto; no se inventan modelos, fuentes ni resultados.
+- Revisé las sugerencias de ChatGPT con la rúbrica y corregí alucinaciones que no correspondían a la actividad; los modelos se declaran como predeterminados/estándar.
 - La revisión visual humana de las capturas y una auditoría formal con axe o Lighthouse quedan como verificaciones complementarias.
-- El formato web debe confirmarse con el docente frente a la consigna original en Genially.
+- El borrador de Genially todavía debe personalizarse, revisarse y presentarse; no se ha publicado.
 
 La responsabilidad sobre el contenido, las decisiones académicas y el uso de las herramientas corresponde al estudiante.
 
@@ -338,4 +260,4 @@ El protocolo integra los temas de la semana en un producto coherente: organizaci
 
 La principal fortaleza del enfoque es la conexión entre una meta abstracta y una evidencia concreta. La principal limitación es que la persistencia local no sustituye un sistema de respaldo o sincronización. Esa limitación se declara y no se oculta.
 
-El resultado es un protocolo personal, verificable y honesto sobre su alcance. Puede utilizarse como base para el estudio, para el proyecto integrador y para futuras experiencias de trabajo colaborativo.
+El resultado es un plan individual que documenta la organización del tiempo, el desarrollo del recurso interactivo y la revisión del contenido. La infografía de Genially sigue pendiente de personalización y revisión antes de la entrega.

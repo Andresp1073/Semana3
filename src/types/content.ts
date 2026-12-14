@@ -3,24 +3,10 @@ import type { SectionId } from "./navigation";
 export interface SiteIdentity {
   author: string;
   course: string;
-  shortCourse: string;
   program: string;
   university: string;
   project: string;
   modality: string;
-}
-
-export interface HeroContent {
-  title: string;
-  subtitle: string;
-  purpose: string;
-  primaryAction: string;
-  secondaryAction: string;
-}
-
-export interface Highlight {
-  title: string;
-  detail: string;
 }
 
 export interface SectionMeta {
@@ -54,24 +40,10 @@ export interface GoalActivity {
   evidence: string;
 }
 
-export interface Adjustment {
-  id: string;
-  difficulty: string;
-  action: string;
-}
-
 export interface Commitment {
   id: string;
   title: string;
   detail: string;
-}
-
-export interface GroupStep {
-  id: string;
-  number: string;
-  title: string;
-  detail: string;
-  output: string;
 }
 
 export interface CycleStep {
@@ -109,11 +81,4 @@ export interface AssessmentQuestion {
   number: string;
   question: string;
   purpose: string;
-}
-
-export interface EvaluationCriterion {
-  id: string;
-  criterion: string;
-  observable: string;
-  indicator: string;
 }
