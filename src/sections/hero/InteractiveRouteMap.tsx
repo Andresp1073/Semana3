@@ -51,10 +51,7 @@ export function InteractiveRouteMap() {
         <h1 id="interactive-route-map-title">
           Diseño de un Protocolo Colaborativo de Gestión del Tiempo y Metas
         </h1>
-        <p>
-          Sigue el orden del 01 al 07 o selecciona un tema para ir directamente
-          a su contenido.
-        </p>
+        <p>Andres Mauricio Peña Guasca</p>
       </header>
 
       <nav className={styles.map} aria-label="Secciones del plan FISH I">
